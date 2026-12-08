@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "30 17 * * 1-5"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["etfs.txt", "scripts/**", ".github/workflows/**"]
 permissions:
   contents: write
 jobs:
