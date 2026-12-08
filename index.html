@@ -35,6 +35,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Helvetica Neu
 .ac li+li{border-top:1px solid var(--line)}
 .ac li[aria-selected=true]{background:var(--soft)}
 .ac b{font-size:16px;font-weight:800}
+.kd{font-style:normal;font-size:11px;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 5px;margin-left:4px;vertical-align:2px}
 .ac .an{grid-column:1/-1;font-size:13px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ac .ap{font-size:14px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .ac .empty{display:block;color:var(--mut);font-size:14px;cursor:default}
@@ -122,7 +123,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
     <div class="tr"><h1>🚀 ETFomo</h1><small id="asof"></small></div>
     <div class="srch">
       <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <input id="q" type="text" inputmode="search" enterkeyhint="search" placeholder="Search ETFs by name or ticker" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ac" aria-autocomplete="list">
+      <input id="q" type="text" inputmode="search" enterkeyhint="search" placeholder="Search ETFs and stocks: Amazon, VWCE…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ac" aria-autocomplete="list">
       <button class="x" id="qx" aria-label="Clear" hidden>×</button>
       <ul class="ac" id="ac" role="listbox" hidden></ul>
     </div>
@@ -281,6 +282,7 @@ const THEMES = [
 ];
 const TICK_THEME = {QQQ:'tech',QQQM:'tech',TQQQ:'tech',SQQQ:'tech',XLK:'tech',VGT:'tech',SMH:'tech',SOXX:'tech',IGV:'tech',HACK:'tech',CIBR:'tech',BOTZ:'tech',ARKK:'tech',XLE:'energy',USO:'energy',UNG:'energy',URA:'energy',ICLN:'energy',TAN:'energy',LIT:'energy',GLD:'gold',IAU:'gold',SLV:'gold',GDX:'gold',TLT:'bonds',IEF:'bonds',SHY:'bonds',AGG:'bonds',BND:'bonds',LQD:'bonds',HYG:'bonds',BIL:'bonds',SGOV:'bonds',EEM:'em',VWO:'em',IEMG:'em',FXI:'em',KWEB:'em',INDA:'em',EWZ:'em',VGK:'europe',IBIT:'crypto',FBTC:'crypto',ETHA:'crypto',BITO:'crypto'};
 function themeOf(f){
+  if (f.theme) return f.theme;
   if (TICK_THEME[f.t]) return TICK_THEME[f.t];
   for (const [re, k] of THEMES) if (re.test(f.n)) return k;
   return 'global';
@@ -436,8 +438,8 @@ function search(){
     return {e, sc};
   }).filter(Boolean).sort((a,b) => b.sc - a.sc).slice(0, 10).map(x => x.e);
   sel = hits.length ? 0 : -1;
-  ac.innerHTML = hits.length ? hits.map((e,i) => `<li role="option" id="o${i}" aria-selected="${i===sel}" data-i="${i}"><b>${hl(e.t, words)}</b><span class="ap">${esc(cur(e.cur))}${num(e.last)} <span class="${cls(e.d)}">${pct(e.d)}</span></span><span class="an">${hl(e.n, words)} · ${esc(e.ex)}</span></li>`).join('')
-    : `<li class="empty">Nothing found. The list has ${CAT.length} popular ETFs — try a ticker like VWCE or VOO.</li>`;
+  ac.innerHTML = hits.length ? hits.map((e,i) => `<li role="option" id="o${i}" aria-selected="${i===sel}" data-i="${i}"><b>${hl(e.t, words)}${e.k === 'stock' ? ' <em class="kd">stock</em>' : ''}</b><span class="ap">${esc(cur(e.cur))}${num(e.last)} <span class="${cls(e.d)}">${pct(e.d)}</span></span><span class="an">${hl(e.n, words)} · ${esc(e.ex)}</span></li>`).join('')
+    : `<li class="empty">Nothing found. The list has ${CAT.length} popular ETFs and stocks — try AMZN or VWCE.</li>`;
   openAc();
 }
 function openAc(){ ac.hidden = false; q.setAttribute('aria-expanded','true'); }

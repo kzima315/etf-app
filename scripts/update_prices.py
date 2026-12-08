@@ -1,4 +1,4 @@
-# Каждый будний день: скачивает дневные цены закрытия за год с Yahoo Finance
+# Каждый будний день (ETF из etfs.txt и акции из stocks.txt): скачивает дневные цены закрытия за год с Yahoo Finance
 # для всех тикеров из etfs.txt, пишет data/<тикер>.json и общий каталог catalog.json.
 import json, datetime, os, time, urllib.request
 
@@ -16,21 +16,29 @@ def get(sym):
         "n": m.get("longName") or m.get("shortName") or sym,
         "cur": m.get("currency") or "",
         "ex": m.get("fullExchangeName") or m.get("exchangeName") or "",
+        "type": "stock" if (m.get("instrumentType") or "").upper() == "EQUITY" else "etf",
         "c": rows,
     }
 
 syms = [l.strip() for l in open("etfs.txt") if l.strip() and not l.startswith("#")]
+THEME = {}
+for l in open("stocks.txt"):
+    if l.strip() and not l.startswith("#"):
+        parts = l.split()
+        syms.append(parts[0]); THEME[parts[0]] = parts[1] if len(parts) > 1 else "global"
 os.makedirs("data", exist_ok=True)
 cat, failed = [], []
 for s in dict.fromkeys(syms):
     try:
         f = get(s)
+        if s in THEME:
+            f["type"], f["theme"] = "stock", THEME[s]
         if len(f["c"]) < 20:
             raise ValueError("too few rows")
         json.dump(f, open(f"data/{s}.json", "w"), ensure_ascii=False, separators=(",", ":"))
         c = f["c"]
         cat.append({"s": s, "t": f["t"], "n": f["n"], "cur": f["cur"], "ex": f["ex"],
-                    "last": c[-1][1], "d": round(c[-1][1] / c[-2][1] - 1, 5)})
+                    "last": c[-1][1], "d": round(c[-1][1] / c[-2][1] - 1, 5), "k": f["type"]})
     except Exception as e:
         failed.append(f"{s}: {e}")
     time.sleep(0.4)
