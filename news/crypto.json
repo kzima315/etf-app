@@ -1,0 +1,32 @@
+{
+ "theme": "crypto",
+ "title": "Crypto",
+ "updated": "2026-12-08T20:55:00Z",
+ "by": "Claude",
+ "items": [
+  {
+   "text": "Bitcoin plunged about 13% to ~$51,000 on Dec 3, breaking below its November low of $55,081.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
+   "date": "2026-12-03"
+  },
+  {
+   "text": "The trigger: a US NSA warning after AI companies reported findings that could affect widely used cryptography. The NSA says there is no immediate threat.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
+   "date": "2026-12-03"
+  },
+  {
+   "text": "About $1.86B of crypto bets were wiped out in 24 hours, and the total crypto market fell below $2 trillion.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
+   "date": "2026-12-03"
+  },
+  {
+   "text": "Part of the money moved into gold, which hit a two-week high the next day.",
+   "src": "Reuters",
+   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591944/gold-rallies-over-2-week-high-softer-fed-rate-outlook-crypto-sell",
+   "date": "2026-12-04"
+  }
+ ]
+}

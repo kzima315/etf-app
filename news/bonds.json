@@ -1,0 +1,32 @@
+{
+ "theme": "bonds",
+ "title": "Bonds",
+ "updated": "2026-12-08T20:55:00Z",
+ "by": "Claude",
+ "items": [
+  {
+   "text": "The Fed is set to resume rate hikes on Dec 9. Markets price at least two more hikes next year; BBVA expects just one.",
+   "src": "BBVA Research",
+   "url": "https://www.bbvaresearch.com/en/publicaciones/us-yields-stay-elevated-as-markets-look-beyond-next-weeks-hike/",
+   "date": "2026-12-02"
+  },
+  {
+   "text": "Treasury yields fell across the curve on Dec 3 (10-year near 5.0%) as stocks and crypto slid and investors looked for safety. Falling yields lift bond prices.",
+   "src": "investingLive",
+   "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
+   "date": "2026-12-03"
+  },
+  {
+   "text": "US jobs unexpectedly fell by 6,000 in November, a sign of slowing growth that usually supports bonds.",
+   "src": "Schaeffer's",
+   "url": "https://www.schaeffersresearch.com/content/ezines/2026/12/04/nasdaq-dragged-over-500-points-on-ai-selloff-jobs-data",
+   "date": "2026-12-04"
+  },
+  {
+   "text": "Traders see ~80% odds of two Fed hikes by January, which pushed the dollar to its highest since April 2025.",
+   "src": "Bloomberg via Emergent",
+   "url": "https://emergent.sh/news/emerging-market-stocks-slide-ai-doubts-grow",
+   "date": "2026-12-04"
+  }
+ ]
+}

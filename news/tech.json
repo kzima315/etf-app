@@ -1,0 +1,38 @@
+{
+ "theme": "tech",
+ "title": "Tech stocks",
+ "updated": "2026-12-08T20:55:00Z",
+ "by": "Claude",
+ "items": [
+  {
+   "text": "Nvidia, the biggest holding in most tech funds, fell 7.8% on Dec 4 after reports it may delay its quarterly 10-Q filing, and another 5.7% on Dec 7.",
+   "src": "IG",
+   "url": "https://www.ig.com/uk/learn/trading/tech-stocks-nvidia-filing-delay-nasdaq-fed-december-2026",
+   "date": "2026-12-07"
+  },
+  {
+   "text": "The chip index SOX dropped 6.4% in a single day; Oracle lost 9.5% and AMD about 8%.",
+   "src": "IG",
+   "url": "https://www.ig.com/uk/learn/trading/tech-stocks-nvidia-filing-delay-nasdaq-fed-december-2026",
+   "date": "2026-12-04"
+  },
+  {
+   "text": "The Wall Street Journal reported that OpenAI's yearly revenue (about $50B) has not grown for two months, raising doubts that huge AI spending will pay off.",
+   "src": "IG",
+   "url": "https://www.ig.com/uk/learn/trading/tech-stocks-nvidia-filing-delay-nasdaq-fed-december-2026",
+   "date": "2026-12-04"
+  },
+  {
+   "text": "The sell-off continued on Dec 7: Micron −6.8%, Broadcom −2.2%, and Nvidia faces questions about its chips reaching China.",
+   "src": "AP",
+   "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/",
+   "date": "2026-12-07"
+  },
+  {
+   "text": "Morgan Stanley turned positive on chipmakers for the first time since June, saying prices already assume almost no profit growth.",
+   "src": "Bloomberg",
+   "url": "https://ca.finance.yahoo.com/news/morgan-stanley-wilson-sees-fed-093011606.html",
+   "date": "2026-12-07"
+  }
+ ]
+}
