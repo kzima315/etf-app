@@ -81,7 +81,7 @@ td{text-align:right;padding:11px 0;border-bottom:1px solid var(--line);white-spa
 td small{display:block;font-size:12px;color:var(--mut)}
 td.b{font-weight:700}
 .hint{font-size:13px;color:var(--mut);margin:6px 0 0}
-.fomo{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.fomo .frow{margin-top:12px}
 .fq{margin:0 0 6px;font-size:13px;color:var(--mut)}
 .frow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .frow span{display:block;font-size:12px;color:var(--mut)}
@@ -254,7 +254,7 @@ function fundSection(f, my){
     <div class="per" role="group" aria-label="Period">${PER.map(([l,d],i) => `<button data-d="${d}" aria-pressed="${i===0}">${l}</button>`).join('')}</div>
     <div class="fig"><svg></svg><div class="tip" hidden></div></div>
     <p class="hint">👆 Tap the chart: what if you'd bought that day</p>
-    <div class="fomo"><p class="fq">If you'd put ${esc(u)}1,000 in…</p><div class="frow"></div></div>
+    <div class="blk fomo"><h3>If you'd put ${esc(u)}1,000 in…</h3><div class="frow"></div></div>
     <div class="blk"><h3>What moved the price</h3><div class="nb">${skeleton(6)}</div></div>
     <div class="blk"><h3>Next 3 months</h3><div class="sb">${skeleton(5)}</div></div>`;
   const fig = el.querySelector('.fig');
