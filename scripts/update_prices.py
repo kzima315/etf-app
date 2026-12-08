@@ -1,9 +1,9 @@
-# Каждый будний день: скачивает дневные цены закрытия за год с Yahoo Finance
+# Каждый будний день: скачивает дневные цены закрытия за 5 лет с Yahoo Finance
 # для всех тикеров из etfs.txt, пишет data/<тикер>.json и общий каталог catalog.json.
 import json, datetime, os, time, urllib.request
 
 def get(sym):
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1y&interval=1d"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5y&interval=1d"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     d = json.load(urllib.request.urlopen(req, timeout=30))["chart"]["result"][0]
     m = d["meta"]
