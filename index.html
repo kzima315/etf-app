@@ -39,6 +39,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Helvetica Neu
 .ac .ap{font-size:14px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .ac .empty{display:block;color:var(--mut);font-size:14px;cursor:default}
 mark{background:none;color:inherit;text-decoration:underline;text-underline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:10px -16px 0;padding:0 16px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:0 14px;font:700 14px inherit;font-family:inherit;color:var(--ink);background:var(--soft);border:1.5px solid transparent;border-radius:18px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .hh{font-size:13px;font-weight:700;color:var(--mut);margin:18px 0 0}
 .back{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font:700 15px inherit;font-family:inherit;color:var(--ink);background:none;border:0;padding:0;cursor:pointer}
 .fund{padding:18px 0 26px;border-bottom:2px solid var(--ink)}
@@ -107,6 +111,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
       <button class="x" id="qx" aria-label="Clear" hidden>×</button>
       <ul class="ac" id="ac" role="listbox" hidden></ul>
     </div>
+    <div class="chips" id="chips" role="group" aria-label="Your ETFs"></div>
   </header>
   <main id="main"></main>
   <p class="foot">Closing prices from Yahoo Finance, updated automatically every weekday evening. News summaries are written by Claude from public reports. Scenarios are a statistical range, not a forecast. Not investment advice.</p>
@@ -286,17 +291,20 @@ async function loadScen(box, f, my){
     <p class="note">Starting from ${esc(u)}${num(sc.p0)}, with ${new Intl.NumberFormat('en-US',{maximumFractionDigits:1}).format(sc.vol*100)}% yearly volatility (average of the last year and last 3 months). A statistical range, not a forecast.</p>`;
 }
 
-// ---- views
-let mode = 'mine';
-function showMine(){
-  mode = 'mine'; const my = ++token;
-  const main = $('main'); main.innerHTML = '<p class="hh">My ETFs</p>';
-  MINE.forEach(f => main.appendChild(fundSection(f, my)));
-  $('asof').textContent = 'Prices as of ' + fd(MINE[0].c[MINE[0].c.length-1][0]);
+// ---- views: one ETF at a time, chosen from chips
+const DEFAULT_CHIPS = MINE.map(m => ({s:m.s, t:m.t}));
+let chips = DEFAULT_CHIPS.slice(), active = chips[0].s;
+try { const saved = JSON.parse(localStorage.getItem('etf-chips') || 'null'); if (Array.isArray(saved) && saved.length) { chips = saved.filter(c => c && c.s && c.t).slice(0, 12); } } catch(e) {}
+for (const d of DEFAULT_CHIPS) if (!chips.some(c => c.s === d.s)) chips.push(d);
+const saveChips = () => { try { localStorage.setItem('etf-chips', JSON.stringify(chips)); } catch(e) {} };
+function renderChips(){
+  const box = $('chips');
+  box.innerHTML = chips.map(c => `<button class="chip" data-s="${esc(c.s)}" aria-pressed="${c.s === active}">${esc(c.t)}</button>`).join('');
+  box.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => { const c = chips.find(x => x.s === b.dataset.s); if (c && c.s !== active) show(c); }));
+  const on = box.querySelector('[aria-pressed=true]'); if (on) on.scrollIntoView({block:'nearest', inline:'nearest'});
 }
-async function pick(e){
-  const my = ++token; mode = 'one';
-  closeAc(); q.value = e.t; qx.hidden = false; q.blur();
+async function show(e){
+  const my = ++token; active = e.s; renderChips();
   const main = $('main');
   main.innerHTML = `<div class="load" role="status" aria-live="polite"><div class="tkr">${esc(e.t)}</div>
     <svg viewBox="0 0 220 80"><path d="M4 64 L40 48 L70 56 L104 30 L136 40 L170 14 L216 20"/></svg>
@@ -307,18 +315,21 @@ async function pick(e){
   let prog = 8; bar.style.width = prog+'%';
   const pt = setInterval(() => { prog = Math.min(90, prog + (90-prog)*0.18); bar.style.width = prog+'%'; }, 500);
   let f = null;
-  try { [f] = await Promise.all([getJSON('data/'+e.s+'.json'), sleep(4000)]); } catch(x) { await sleep(1500); }
+  try { [f] = await Promise.all([getJSON('data/'+e.s+'.json'), sleep(3500)]); } catch(x) { await sleep(1500); }
+  if (!f) { const m = MINE.find(x => x.s === e.s); if (m) f = m; }
   stop(); clearInterval(pt);
   if (my !== token) return;
   bar.style.width = '100%'; await sleep(350);
   if (my !== token) return;
   if (!f || !f.c || f.c.length < 2) { main.innerHTML = `<p class="err" style="text-align:center;padding:40px 0">Couldn't load ${esc(e.t)}. Check your connection and try again.</p>`; return; }
   main.innerHTML = '';
-  const back = document.createElement('button'); back.className = 'back'; back.textContent = '← My ETFs';
-  back.addEventListener('click', () => { q.value = ''; qx.hidden = true; showMine(); window.scrollTo(0,0); });
-  main.appendChild(back);
   main.appendChild(fundSection(f, my));
   $('asof').textContent = 'Prices as of ' + fd(f.c[f.c.length-1][0]);
+}
+function pick(e){
+  closeAc(); q.value = ''; qx.hidden = true; q.blur();
+  chips = [{s:e.s, t:e.t}, ...chips.filter(c => c.s !== e.s)].slice(0, 12);
+  saveChips(); show(e);
 }
 
 // ---- search
@@ -364,9 +375,8 @@ ac.addEventListener('pointerdown', e => { const li = e.target.closest('li[data-i
 qx.addEventListener('click', () => { q.value = ''; qx.hidden = true; closeAc(); q.focus(); });
 document.addEventListener('pointerdown', e => { if (!e.target.closest('.srch')) closeAc(); });
 
-// ---- start: my funds, fresh prices if available
-Promise.all(MINE.map(m => getJSON('data/'+m.s+'.json').then(d => { if (d.c && d.c.length > 5) { m.c = d.c; m.n = d.n || m.n; } }).catch(() => {})))
-  .then(() => { if (mode === 'mine') showMine(); });
+// ---- start
+show(chips[0]);
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 </script>
