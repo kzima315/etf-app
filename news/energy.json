@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-08T20:55:00Z",
+ "updated": "2026-12-08T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil rose about 1% on Dec 8 (Brent $90.75, WTI $82.29) on Gulf tensions; Gulf exports are still ~20% below pre-war levels.",
+   "src": "EurAsia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
+   "date": "2026-12-08"
+  },
   {
    "text": "Brent oil topped $96 on Dec 2 after Iran said five tankers hit sea mines in the Strait of Hormuz; it had already jumped ~5% the day before.",
    "src": "Al-Monitor",

@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-08T20:55:00Z",
+ "updated": "2026-12-08T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US yields rose on Dec 8 (10-year 5.03%, 2-year 4.84%) before Wednesday's Fed decision; a 0.25-point hike is ~95% priced in.",
+   "src": "EurAsia Business News / CME",
+   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
+   "date": "2026-12-08"
+  },
   {
    "text": "The Fed is set to resume rate hikes on Dec 9. Markets price at least two more hikes next year; BBVA expects just one.",
    "src": "BBVA Research",

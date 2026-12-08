@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-08T20:55:00Z",
+ "updated": "2026-12-08T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Tech led a rebound on Dec 8 (Nasdaq +0.8%), but Nvidia slipped 0.9% before Wednesday's deadline to file its delayed quarterly report, and Tesla is down ~13% this week after SpaceX merger talks collapsed.",
+   "src": "EurAsia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
+   "date": "2026-12-08"
+  },
   {
    "text": "Nvidia, the biggest holding in most tech funds, fell 7.8% on Dec 4 after reports it may delay its quarterly 10-Q filing, and another 5.7% on Dec 7.",
    "src": "IG",
@@ -26,12 +32,6 @@
    "text": "The sell-off continued on Dec 7: Micron −6.8%, Broadcom −2.2%, and Nvidia faces questions about its chips reaching China.",
    "src": "AP",
    "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/",
-   "date": "2026-12-07"
-  },
-  {
-   "text": "Morgan Stanley turned positive on chipmakers for the first time since June, saying prices already assume almost no profit growth.",
-   "src": "Bloomberg",
-   "url": "https://ca.finance.yahoo.com/news/morgan-stanley-wilson-sees-fed-093011606.html",
    "date": "2026-12-07"
   }
  ]

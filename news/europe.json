@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-08T20:55:00Z",
+ "updated": "2026-12-08T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The ECB is expected to raise rates by 0.25 points to 2.75% on Dec 17, a headwind for European stock valuations.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/",
+   "date": "2026-12-08"
+  },
   {
    "text": "The STOXX 600 held near 657 on Dec 7 after two weekly gains in a row, with banks up 0.6%.",
    "src": "Reuters",

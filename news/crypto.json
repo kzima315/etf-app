@@ -1,9 +1,21 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-08T20:55:00Z",
+ "updated": "2026-12-08T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin hovers near $47,500 after a weekend low around $40,900; it's down ~21% in a week and the crypto fear index sits at 7 out of 100.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/",
+   "date": "2026-12-08"
+  },
+  {
+   "text": "Bitcoin ETFs saw about $1.8B of outflows in the week to Dec 4, a sign big investors are pulling back.",
+   "src": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/",
+   "date": "2026-12-08"
+  },
   {
    "text": "Bitcoin plunged about 13% to ~$51,000 on Dec 3, breaking below its November low of $55,081.",
    "src": "investingLive",
@@ -21,12 +33,6 @@
    "src": "investingLive",
    "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
    "date": "2026-12-03"
-  },
-  {
-   "text": "Part of the money moved into gold, which hit a two-week high the next day.",
-   "src": "Reuters",
-   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591944/gold-rallies-over-2-week-high-softer-fed-rate-outlook-crypto-sell",
-   "date": "2026-12-04"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-08T20:55:00Z",
+ "updated": "2026-12-08T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks bounced on Dec 8 (S&P 500 +0.5%, Dow +0.6%) as investors bought after two tech sell-offs, ahead of the Fed's decision on Wednesday.",
+   "src": "EurAsia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
+   "date": "2026-12-08"
+  },
   {
    "text": "The Fed is expected to raise rates by 0.25 points to 4.00–4.25% on Dec 9, because US inflation is still above 3%. Higher rates make stocks look more expensive.",
    "src": "IG",
@@ -26,12 +32,6 @@
    "text": "November inflation lands on Thursday (around 3.7% a year expected), while oil stays above $90 because of the US–Iran conflict around the Strait of Hormuz.",
    "src": "AP",
    "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/",
-   "date": "2026-12-07"
-  },
-  {
-   "text": "Morgan Stanley thinks this Fed meeting will be the peak of tightening and suggests buying the dip after the S&P 500's roughly 10% fall in November.",
-   "src": "Bloomberg",
-   "url": "https://ca.finance.yahoo.com/news/morgan-stanley-wilson-sees-fed-093011606.html",
    "date": "2026-12-07"
   }
  ]

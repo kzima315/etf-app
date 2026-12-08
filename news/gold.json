@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-08T20:55:00Z",
+ "updated": "2026-12-08T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold held near $3,770 on Dec 8, slightly lower, as traders waited for the Fed's rate decision on Wednesday.",
+   "src": "EurAsia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
+   "date": "2026-12-08"
+  },
   {
    "text": "Gold jumped about 2.6% to ~$3,756 an ounce on Dec 3–4, its highest since Nov 18, as weak US jobs data and cheaper oil eased worries about high rates.",
    "src": "Reuters",
@@ -21,12 +27,6 @@
    "src": "investingLive",
    "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
    "date": "2026-12-03"
-  },
-  {
-   "text": "Central banks keep buying: Poland said it held 700 tonnes of gold at the end of November.",
-   "src": "Reuters",
-   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591944/gold-rallies-over-2-week-high-softer-fed-rate-outlook-crypto-sell",
-   "date": "2026-12-04"
   }
  ]
 }
