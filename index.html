@@ -79,6 +79,19 @@ th:first-child,td:first-child{text-align:left}
 td{text-align:right;padding:11px 0;border-bottom:1px solid var(--line);white-space:nowrap}
 td small{display:block;font-size:12px;color:var(--mut)}
 td.b{font-weight:700}
+.hint{font-size:13px;color:var(--mut);margin:6px 0 0}
+.fomo{margin-top:22px;padding:16px;border-radius:14px;background:var(--soft)}
+.fomo h3{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
+.fq{margin:0 0 8px;font-size:15px}
+.fc{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.fc button{min-height:36px;padding:0 12px;font:700 14px inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:18px;cursor:pointer}
+.fc button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fc button:disabled{opacity:.35;cursor:default}
+.fr{display:flex;align-items:center;gap:14px;margin-top:10px}
+.fe{font-size:46px;line-height:1}
+.fl{margin:0;font-size:13px;color:var(--mut)}
+.fv{margin:2px 0;font-size:34px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.1}
+.fp{margin:0;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
 .fan{position:relative;height:260px;margin-top:10px;touch-action:pan-y}
 .fan svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .leg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
@@ -167,10 +180,10 @@ function stats(f){
   const back = k => c[Math.max(0, n-1-k)];
   const lastD = new Date(f.c[n-1][0]+'T00:00:00Z');
   const since = days => { const t = new Date(lastD - days*864e5).toISOString().slice(0,10); const i = f.c.findIndex(r => r[0] >= t); return c[Math.max(0,i)]; };
-  return {last, day:last/back(1)-1, week:last/back(5)-1, month:last/since(30)-1, year:last/c[0]-1};
+  return {last, day:last/back(1)-1, week:last/back(5)-1, month:last/since(30)-1, year:last/since(365)-1};
 }
 function scenarios(f){
-  const c = f.c.map(r => r[1]); const lr = c.slice(1).map((v,i) => Math.log(v/c[i]));
+  const c = f.c.slice(-253).map(r => r[1]); const lr = c.slice(1).map((v,i) => Math.log(v/c[i]));
   const sd = a => { const m = a.reduce((x,y)=>x+y,0)/a.length; return Math.sqrt(a.reduce((x,y)=>x+(y-m)**2,0)/(a.length-1)); };
   const s = (sd(lr) + sd(lr.slice(-63)))/2*Math.sqrt(252), mu = 0.08, Z = 1.2816, p0 = c[c.length-1];
   const today = new Date(); today.setHours(0,0,0,0);
@@ -218,7 +231,7 @@ function drawChart(fig){
     const i = Math.max(0, Math.min(n-1, Math.round((ev.clientX-rect.left)/(W-R)*(n-1)))), px = X(i);
     rule.setAttribute('x1',px); rule.setAttribute('x2',px); rule.setAttribute('opacity','.3');
     dot.setAttribute('cx',px); dot.setAttribute('cy',Y(vals[i])); dot.setAttribute('opacity','1');
-    tip.hidden = false; tip.textContent = fd(pts[i][0], true)+' · '+u+num(vals[i]);
+    tip.hidden = false; const gain = vals[n-1]/vals[i]-1; tip.textContent = fd(pts[i][0], true)+' · '+u+num(vals[i]) + (i < n-1 ? ` · bought here: ${pct(gain)} ${gain >= 0.005 ? '🤑' : gain <= -0.005 ? '😭' : '😐'}` : ' · today');
     const tw = tip.offsetWidth; tip.style.left = Math.min(Math.max(px, tw/2), W-tw/2)+'px';
   };
   const hide = () => { rule.setAttribute('opacity','0'); dot.setAttribute('opacity','0'); tip.hidden = true; };
@@ -241,11 +254,19 @@ function fundSection(f, my){
     <div class="stats">
       <div class="st"><span>Week</span><b class="${cls(s.week)}">${pct(s.week)}</b></div>
       <div class="st"><span>Month</span><b class="${cls(s.month)}">${pct(s.month)}</b></div>
-      <div class="st"><span>${f.c.length > 200 ? 'Year' : 'Period'}</span><b class="${cls(s.year)}">${pct(s.year)}</b></div>
+      <div class="st"><span>${f.c.length > 240 ? 'Year' : 'Period'}</span><b class="${cls(s.year)}">${pct(s.year)}</b></div>
       <div class="st"><span>Price as of</span><b>${fd(f.c[f.c.length-1][0])}</b></div>
     </div>
     <div class="per" role="group" aria-label="Period">${PER.map(([l,d],i) => `<button data-d="${d}" aria-pressed="${i===0}">${l}</button>`).join('')}</div>
     <div class="fig"><svg></svg><div class="tip" hidden></div></div>
+    <p class="hint">👆 Tap the chart to see what you'd have if you bought on that day</p>
+    <div class="fomo">
+      <h3>FOMO calculator</h3>
+      <p class="fq">If you'd invested</p>
+      <div class="fc amt" role="group" aria-label="Amount">${[100,1000,10000].map((a,i) => `<button data-a="${a}" aria-pressed="${i===1}">${esc(u)}${a.toLocaleString('en-US')}</button>`).join('')}</div>
+      <div class="fc ago" role="group" aria-label="When">${[['1 month ago',30],['6 months ago',182],['1 year ago',365]].map(([l,d],i) => `<button data-d="${d}" aria-pressed="${i===2}">${l}</button>`).join('')}</div>
+      <div class="fr" aria-live="polite"><span class="fe"></span><div><p class="fl">you'd have now</p><p class="fv"></p><p class="fp"></p></div></div>
+    </div>
     <div class="blk"><h3>What moved the price</h3><div class="nb">${skeleton(6)}</div></div>
     <div class="blk"><h3>Next 3 months</h3><div class="sb">${skeleton(5)}</div></div>`;
   const fig = el.querySelector('.fig');
@@ -255,6 +276,7 @@ function fundSection(f, my){
     el.querySelectorAll('.per button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
     figState.get(fig).days = +b.dataset.d; drawChart(fig);
   }));
+  setupFomo(el, f);
   loadNews(el.querySelector('.nb'), f, my);
   loadScen(el.querySelector('.sb'), f, my);
   return el;
@@ -287,6 +309,34 @@ async function loadNews(box, f, my){
     const url = /^https?:\/\//.test(it.url) ? it.url : '';
     return `<li><div>${esc(it.text)}<small>${it.date ? esc(fd(it.date))+' · ' : ''}${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(it.src)}</a>` : esc(it.src)}</small></div></li>`;
   }).join('') + '</ol>';
+}
+function setupFomo(el, f){
+  const box = el.querySelector('.fomo'), u = cur(f.cur);
+  const st = {a:1000, d:365};
+  const val = box.querySelector('.fv'), pc = box.querySelector('.fp'), em = box.querySelector('.fe');
+  let shown = 0, anim = 0;
+  const lastD = new Date(f.c[f.c.length-1][0]+'T00:00:00Z');
+  const firstD = f.c[0][0];
+  const tooOld = t => Date.parse(firstD) - Date.parse(t) > 10*864e5;
+  function calc(){
+    const t = new Date(lastD - st.d*864e5).toISOString().slice(0,10);
+    box.querySelectorAll('.ago button').forEach(b => { b.disabled = tooOld(new Date(lastD - b.dataset.d*864e5).toISOString().slice(0,10)); });
+    if (tooOld(t)) { val.textContent = '—'; pc.textContent = `Not enough history: ${f.t} data starts ${fd(firstD, true)}`; em.textContent = '🤷'; return; }
+    const i = f.c.findIndex(r => r[0] >= t), p0 = f.c[i][1], p1 = f.c[f.c.length-1][1];
+    const target = st.a * p1/p0, g = p1/p0-1, diff = target - st.a;
+    em.textContent = g >= 0.2 ? '🤑' : g >= 0.005 ? '😏' : g > -0.005 ? '😐' : g > -0.15 ? '😬' : '😭';
+    pc.textContent = `${diff >= 0 ? '+' : '−'}${u}${num(Math.abs(diff))} (${pct(g)}) since ${fd(f.c[i][0], true)}`;
+    pc.className = 'fp ' + cls(g);
+    cancelAnimationFrame(anim);
+    const from = shown || st.a, t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700;
+    const step = now => { const k = dur ? Math.min(1, (now-t0)/dur) : 1, e = 1-Math.pow(1-k,3); shown = from + (target-from)*e; val.textContent = u + num(shown); if (k < 1) anim = requestAnimationFrame(step); };
+    anim = requestAnimationFrame(step);
+  }
+  box.querySelectorAll('.amt button').forEach(b => b.addEventListener('click', () => { st.a = +b.dataset.a; box.querySelectorAll('.amt button').forEach(x => x.setAttribute('aria-pressed', String(x===b))); calc(); }));
+  box.querySelectorAll('.ago button').forEach(b => b.addEventListener('click', () => { if (b.disabled) return; st.d = +b.dataset.d; box.querySelectorAll('.ago button').forEach(x => x.setAttribute('aria-pressed', String(x===b))); calc(); }));
+  const okB = [...box.querySelectorAll('.ago button')].filter(b => !tooOld(new Date(lastD - b.dataset.d*864e5).toISOString().slice(0,10)));
+  if (okB.length && tooOld(new Date(lastD - st.d*864e5).toISOString().slice(0,10))) { const b = okB[okB.length-1]; st.d = +b.dataset.d; box.querySelectorAll('.ago button').forEach(x => x.setAttribute('aria-pressed', String(x===b))); }
+  calc();
 }
 async function loadScen(box, f, my){
   const stop = rotate(box.querySelector('.ph'), P_SCEN, 1800);
