@@ -5,6 +5,7 @@ MSFT tech
 NVDA tech
 AMZN tech
 GOOGL tech
+BKNG tech
 META tech
 TSLA tech
 AVGO tech
