@@ -109,7 +109,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
     </div>
   </header>
   <main id="main"></main>
-  <p class="foot">Closing prices and headlines from Yahoo Finance, updated automatically every weekday evening. Scenarios are a statistical range, not a forecast. Not investment advice.</p>
+  <p class="foot">Closing prices from Yahoo Finance, updated automatically every weekday evening. News loads live from Yahoo Finance. Scenarios are a statistical range, not a forecast. Not investment advice.</p>
 </div>
 
 <script>
@@ -244,14 +244,42 @@ function fundSection(f, my){
   loadScen(el.querySelector('.sb'), f, my);
   return el;
 }
+// News is fetched live, only for the fund being viewed (Yahoo Finance RSS via rss2json).
+// Yahoo has no headlines for most European listings, so those use the closest US-listed twin.
+const TWINS = [
+  [/nasdaq|ndx/i,'QQQ'], [/s&p ?500.*(information tech|it\b)|s&p 500 info/i,'XLK'], [/s&p ?500/i,'SPY'],
+  [/world.*(tech|information)/i,'IXN'], [/all[- ]world|acwi|all country/i,'ACWI'], [/emerging/i,'EEM'],
+  [/msci world.*small|world small/i,'VSS'], [/msci world|developed world|ftse developed/i,'URTH'],
+  [/semiconductor/i,'SMH'], [/artificial intelligence|\bai\b|robotics/i,'BOTZ'], [/clean energy/i,'ICLN'],
+  [/gold/i,'GLD'], [/treasury.*20|20\+/i,'TLT'], [/aggregate|global bond|agg/i,'AGG'], [/euro ?stoxx ?50/i,'FEZ'],
+  [/stoxx ?600|europe/i,'VGK'], [/\bdax\b|germany/i,'EWG'], [/emu|eurozone/i,'EZU'], [/japan/i,'EWJ'],
+  [/small ?cap value/i,'AVUV'], [/small ?cap/i,'IWM'], [/dividend|high div/i,'VYM'], [/momentum/i,'MTUM'],
+  [/value/i,'VLUE'], [/quality/i,'QUAL'], [/usa|us\b|united states/i,'VTI']
+];
+function newsTarget(f){
+  if (!f.s.includes('.')) return {sym:f.s, twin:false};
+  for (const [re, sym] of TWINS) if (re.test(f.n)) return {sym, twin:true};
+  return {sym:'SPY', twin:'market'};
+}
+const rss = sym => 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent('https://feeds.finance.yahoo.com/rss/2.0/headline?s='+sym+'&region=US&lang=en-US');
+async function fetchNews(sym){
+  const j = await fetch(rss(sym)).then(r => r.json());
+  if (j.status !== 'ok') throw new Error(j.message || 'news error');
+  return (j.items || []).map(i => ({title:i.title, link:i.link, pub:(i.link.match(/^https?:\/\/(?:www\.)?([^\/]+)/) || [,''])[1], time:Date.parse(String(i.pubDate).replace(' ','T')+'Z')/1000})).filter(i => i.title);
+}
 async function loadNews(box, f, my){
   const stop = rotate(box.querySelector('.ph'), P_NEWS, 1800);
-  let d = null;
-  try { [d] = await Promise.all([getJSON('news/'+f.s+'.json'), sleep(2200 + Math.random()*1200)]); } catch(e) { await sleep(1200); }
+  let tgt = newsTarget(f), items = null;
+  const work = (async () => {
+    try { items = await fetchNews(tgt.sym); } catch(e) { items = null; }
+    if (items && !items.length && tgt.sym !== 'SPY') { tgt = {sym:'SPY', twin:'market'}; try { items = await fetchNews('SPY'); } catch(e) {} }
+  })();
+  await Promise.all([work, sleep(2200 + Math.random()*1200)]);
   stop(); if (my !== token) return;
-  if (!d || !d.items || !d.items.length) { box.innerHTML = '<p class="err">No news right now. Try again later.</p>'; return; }
-  const head = d.scope === 'market' ? `<p class="sub">No recent headlines for ${esc(f.t)}. General market news:</p>` : '';
-  box.innerHTML = head + '<ul class="news">' + d.items.map(it => {
+  if (!items || !items.length) { box.innerHTML = '<p class="err">Couldn\u2019t load news right now. Try again later.</p>'; return; }
+  const head = tgt.twin === 'market' ? `<p class="sub">No headlines for ${esc(f.t)} itself. General US market news:</p>`
+    : tgt.twin ? `<p class="sub">${esc(f.t)} is listed in Europe, so these are headlines for its US twin ${esc(tgt.sym)}, which tracks the same market.</p>` : '';
+  box.innerHTML = head + '<ul class="news">' + items.slice(0, 7).map(it => {
     const url = /^https?:\/\//.test(it.link) ? it.link : '#';
     return `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(it.title)}</a><small>${esc(it.pub)}${it.time ? ' · '+ago(it.time) : ''}</small></li>`;
   }).join('') + '</ul>';
