@@ -161,7 +161,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #4d6b
   </header>
   <section id="mood" class="mood" hidden></section>
   <main id="main"></main>
-  <p class="foot">Closing prices from Yahoo Finance, updated automatically every weekday evening. News summaries are written by Claude from public reports. Scenarios are a statistical range, not a forecast. Not investment advice.</p>
+  <p class="foot">Closing prices from Yahoo Finance, updated automatically every weekday evening. News summaries are written by Claude from public reports. Not investment advice.</p>
 </div>
 
 <script>
@@ -297,8 +297,7 @@ function fundSection(f, my){
       <p class="hint">Touch the chart: what if you’d bought that day?</p>
     </div>
     <div class="fomo"></div>
-    <div class="sec"><h3>What moved the price</h3><div class="nb">${skeleton(6)}</div></div>
-    <div class="sec"><h3>Next 3 months</h3><div class="sb">${skeleton(5)}</div></div>`;
+    <div class="sec"><h3>What moved the price</h3><div class="nb">${skeleton(6)}</div></div>`;
   const fig = el.querySelector('.fig');
   figState.set(fig, {f, days:30, band:bc});
   figRO.observe(fig);
@@ -311,7 +310,6 @@ function fundSection(f, my){
   setupFomo(el, f);
   setupMood(el.querySelector('.smood'), f, m);
   loadNews(el.querySelector('.nb'), f, my);
-  loadScen(el.querySelector('.sb'), f, my, bc);
   return el;
 }
 // News: 3-5 plain-language summaries of what moved prices, written by Claude and grouped by market theme.
