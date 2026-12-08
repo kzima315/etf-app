@@ -44,7 +44,20 @@ mark{background:none;color:inherit;text-decoration:underline;text-underline-offs
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;min-height:36px;padding:0 14px;font:700 14px inherit;font-family:inherit;color:var(--ink);background:var(--soft);border:1.5px solid transparent;border-radius:18px;cursor:pointer;white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.smood{margin-top:22px}
+.sm{display:flex;align-items:center;gap:14px;margin-top:12px}
+.sme{font-size:44px;line-height:1}
+.smb{flex:1}
+.smb b{font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
+.smbar{position:relative;height:8px;border-radius:4px;margin:8px 0 4px;background:linear-gradient(90deg,#d9534f,#e3a03f 30%,#a3a3a3 50%,#4fb3a0 70%,#2f9e55)}
+.smbar i{position:absolute;top:-4px;width:6px;height:16px;margin-left:-3px;border-radius:3px;background:var(--ink);box-shadow:0 0 0 2px var(--bg)}
+.sml{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.sml2{list-style:none;margin:10px 0 0;padding:0}
+.sml2 li{display:flex;gap:8px;padding:4px 0;font-size:15px}
+.sml2 li span{width:22px;flex:none}
 .mood{margin:12px 0 0}
+.mpill{min-height:32px;padding:0 12px;border:0;border-radius:16px;background:var(--soft);color:var(--ink);font:700 14px inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
+.mpill[aria-expanded=true]{background:var(--ink);color:var(--bg)}
 .mbtn{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:8px 12px;border:0;border-radius:12px;background:var(--soft);color:var(--ink);font:15px/1.2 inherit;font-family:inherit;cursor:pointer;text-align:left}
 .mbtn .me{font-size:22px}
 .mbtn b{font-weight:800}
@@ -137,7 +150,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset
 <body>
 <div class="app">
   <header class="top">
-    <div class="tr"><h1>🚀 ETFomo</h1><small id="asof"></small></div>
+    <div class="tr"><h1>🚀 ETFomo</h1><button class="mpill" id="mpill" aria-expanded="false" aria-controls="mood" hidden></button></div>
     <div class="srch">
       <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
       <input id="q" type="text" inputmode="search" enterkeyhint="search" placeholder="Search ETFs and stocks: Amazon, VWCE…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="ac" aria-autocomplete="list">
@@ -269,6 +282,7 @@ function fundSection(f, my){
       <div class="st"><span>${f.c.length > 240 ? 'Year' : 'Period'}</span><b class="${cls(s.year)}">${pct(s.year)}</b></div>
       <div class="st"><span>Price as of</span><b>${fd(f.c[f.c.length-1][0])}</b></div>
     </div>
+    <div class="blk smood"></div>
     <div class="per" role="group" aria-label="Period">${PER.map(([l,d],i) => `<button data-d="${d}" aria-pressed="${i===0}">${l}</button>`).join('')}</div>
     <div class="fig"><svg></svg><div class="tip" hidden></div></div>
     <p class="hint">👆 Tap the chart: what if you'd bought that day</p>
@@ -283,6 +297,7 @@ function fundSection(f, my){
     figState.get(fig).days = +b.dataset.d; drawChart(fig);
   }));
   setupFomo(el, f);
+  setupMood(el.querySelector('.smood'), f);
   loadNews(el.querySelector('.nb'), f, my);
   loadScen(el.querySelector('.sb'), f, my);
   return el;
@@ -327,6 +342,39 @@ function setupFomo(el, f){
     const e = g >= 0.2 ? '🤑' : g >= 0.005 ? '😏' : g > -0.005 ? '😐' : g > -0.15 ? '😬' : '😭';
     return `<div><span>${l}</span><b class="${cls(g)}">${esc(u)}${Math.round(1000*(1+g)).toLocaleString('en-US')} ${e}</b></div>`;
   }).join('');
+}
+function secMood(f){
+  const c = f.c.map(r => r[1]), n = c.length, last = c[n-1];
+  if (n < 40) return null;
+  const q = c.slice(-15), ch = q.slice(1).map((v,i) => v - q[i]);
+  const up = ch.filter(x => x > 0).reduce((a,b) => a+b, 0)/14, dn = -ch.filter(x => x < 0).reduce((a,b) => a+b, 0)/14;
+  const rsi = dn === 0 ? 100 : 100 - 100/(1 + up/dn);
+  const m1 = last/c[Math.max(0, n-22)] - 1;
+  const L = Math.min(200, n-1), ma = c.slice(-L-1, -1).reduce((a,b) => a+b, 0)/L, vsMa = last/ma - 1;
+  const hi = Math.max(...c), dd = last/hi - 1;
+  const lr = c.slice(1).map((v,i) => Math.log(v/c[i]));
+  const sd = a => { const mu = a.reduce((x,y)=>x+y,0)/a.length; return Math.sqrt(a.reduce((x,y)=>x+(y-mu)**2,0)/(a.length-1)); };
+  const vr = sd(lr.slice(-20))/sd(lr);
+  const cl = x => Math.max(0, Math.min(100, x));
+  const s1 = (cl((rsi-30)/40*100) + cl(50 + m1/0.15*50))/2, s2 = cl(50 + vsMa/0.15*50), s3 = cl(100 + dd/0.3*100), s4 = cl(50 - (vr-1)/0.5*50);
+  const score = Math.round((s1+s2+s3+s4)/4);
+  const p0 = v => Math.abs(Math.round(v*100));
+  const lines = [
+    rsi > 70 ? ['🔥', `${m1 >= 0 ? 'Up' : 'Down'} ${p0(m1)}% in a month, running hot`] : rsi < 30 ? ['🧊', `${m1 >= 0 ? 'Up' : 'Down'} ${p0(m1)}% in a month, oversold`] : [m1 >= 0 ? '↗️' : '↘️', `${m1 >= 0 ? 'Up' : 'Down'} ${p0(m1)}% in a month`],
+    vsMa >= 0 ? ['📈', `Above its ${L >= 200 ? '200-day' : L+'-day'} average (+${p0(vsMa)}%)`] : ['📉', `Below its ${L >= 200 ? '200-day' : L+'-day'} average (−${p0(vsMa)}%)`],
+    dd > -0.01 ? ['⛰️', 'At its 1-year high'] : ['⛰️', `${p0(dd)}% below its 1-year high`],
+    vr < 0.85 ? ['😌', 'Swings calmer than usual'] : vr > 1.2 ? ['🎢', 'Swings wilder than usual'] : ['🙂', 'Swings about as usual']
+  ];
+  return {score, lines};
+}
+const secLabel = x => x < 25 ? ['Very fearful','🥶'] : x < 45 ? ['Fearful','😬'] : x <= 55 ? ['Neutral','😐'] : x <= 75 ? ['Greedy','😏'] : ['Very greedy','🤑'];
+function setupMood(box, f){
+  const m = secMood(f);
+  if (!m) { box.remove(); return; }
+  const [lab, emo] = secLabel(m.score);
+  box.innerHTML = `<h3>${esc(f.t)} mood</h3>
+    <div class="sm"><span class="sme">${emo}</span><div class="smb"><b>${lab} · ${m.score}</b><div class="smbar"><i style="left:${m.score}%"></i></div><div class="sml"><span>🥶 Fear</span><span>Greed 🤑</span></div></div></div>
+    <ul class="sml2">${m.lines.map(([e,t]) => `<li><span>${e}</span>${esc(t)}</li>`).join('')}</ul>`;
 }
 async function loadScen(box, f, my){
   const stop = rotate(box.querySelector('.ph'), P_SCEN, 1800);
@@ -425,7 +473,7 @@ async function show(e){
   if (!f || !f.c || f.c.length < 2) { main.innerHTML = `<p class="err" style="text-align:center;padding:40px 0">Couldn't load ${esc(e.t)}. Check your connection and try again.</p>`; return; }
   main.innerHTML = '';
   main.appendChild(fundSection(f, my));
-  $('asof').textContent = 'Prices as of ' + fd(f.c[f.c.length-1][0]);
+  
 }
 function pick(e){
   closeAc(); q.value = ''; qx.hidden = true; q.blur();
@@ -477,7 +525,7 @@ qx.addEventListener('click', () => { q.value = ''; qx.hidden = true; closeAc(); 
 document.addEventListener('pointerdown', e => { if (!e.target.closest('.srch')) closeAc(); });
 
 // ---- market mood
-const MOOD_COL = ['#2f6fdb','#7ea6e8','#a3a3a3','#7cc49a','#1f9d55'];
+const MOOD_COL = ['#d9534f','#e3a03f','#a3a3a3','#4fb3a0','#2f9e55'];
 function gaugeSVG(score){
   const cx = 150, cy = 140, r = 110, w = 22;
   const pt = (a, rr) => [cx - rr*Math.cos(a), cy - rr*Math.sin(a)];
@@ -493,18 +541,17 @@ function gaugeSVG(score){
 const moodLabel = x => x < 25 ? ['Extreme fear','🥶'] : x < 45 ? ['Fear','😬'] : x <= 55 ? ['Neutral','😐'] : x <= 75 ? ['Greed','😏'] : ['Extreme greed','🤑'];
 getJSON('mood.json').then(m => {
   if (!m || typeof m.score !== 'number') return;
-  const box = $('mood'); box.hidden = false;
-  let open = false; try { open = localStorage.getItem('etf-mood-open') === '1'; } catch(e) {}
+  const box = $('mood'), pill = $('mpill');
+  pill.hidden = false; pill.textContent = `Market ${m.emoji} ${m.score}`; pill.setAttribute('aria-label', `Market mood: ${m.label}, ${m.score} of 100`);
+  let open = false;
   const cmp = [['prev','Yesterday'],['week','1 week'],['month','1 month'],['quarter','3 months']].filter(([k]) => m.hist && m.hist[k]);
-  box.innerHTML = `<button class="mbtn" aria-expanded="${open}" aria-controls="mdet"><span class="me">${esc(m.emoji)}</span><span>Market mood: <b>${esc(m.label)}</b></span><span class="mn">${m.score}</span><span class="ch">›</span></button>
-    <div class="mdet" id="mdet" ${open ? '' : 'hidden'}>
+  box.innerHTML = `<div class="mdet blk"><h3>Market mood: ${esc(m.emoji)} ${esc(m.label)}</h3>
       ${gaugeSVG(m.score)}
       <div class="mcmp">${cmp.map(([k,l]) => { const s = m.hist[k].score; return `<div><span>${l}</span><b>${moodLabel(s)[1]} ${s}</b></div>`; }).join('')}</div>
       <ul class="msig">${(m.signals||[]).map(s => `<li><div class="sh"><span>${esc(s.name)}</span><em>${esc(s.emoji)} ${esc(s.label)} · ${esc(s.value)}</em></div><p>${esc(s.text)}</p></li>`).join('')}</ul>
       <p class="note">Our own 0–100 score from 5 market signals, updated every weekday evening (${esc(fd(m.date))}). 0 is panic, 100 is euphoria. Not advice.</p>
     </div>`;
-  const btn = box.querySelector('.mbtn'), det = box.querySelector('.mdet');
-  btn.addEventListener('click', () => { open = !open; det.hidden = !open; btn.setAttribute('aria-expanded', String(open)); try { localStorage.setItem('etf-mood-open', open ? '1' : '0'); } catch(e) {} });
+  pill.addEventListener('click', () => { open = !open; box.hidden = !open; pill.setAttribute('aria-expanded', String(open)); if (open) window.scrollTo({top:0, behavior:'smooth'}); });
 }).catch(() => {});
 
 // ---- start
