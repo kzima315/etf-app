@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:30:09Z",
+ "updated": "2026-12-08T21:36:04Z",
  "date": "2026-12-08",
  "score": 42,
  "label": "Fear",
@@ -44,7 +44,7 @@
   {
    "k": "breadth",
    "name": "Breadth",
-   "score": 47,
+   "score": 46,
    "value": "48%",
    "text": "Share of popular stocks trading above their 50-day average. Many rising together means broad optimism.",
    "label": "Neutral",
