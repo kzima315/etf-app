@@ -80,18 +80,11 @@ td{text-align:right;padding:11px 0;border-bottom:1px solid var(--line);white-spa
 td small{display:block;font-size:12px;color:var(--mut)}
 td.b{font-weight:700}
 .hint{font-size:13px;color:var(--mut);margin:6px 0 0}
-.fomo{margin-top:22px;padding:16px;border-radius:14px;background:var(--soft)}
-.fomo h3{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
-.fq{margin:0 0 8px;font-size:15px}
-.fc{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
-.fc button{min-height:36px;padding:0 12px;font:700 14px inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:18px;cursor:pointer}
-.fc button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.fc button:disabled{opacity:.35;cursor:default}
-.fr{display:flex;align-items:center;gap:14px;margin-top:10px}
-.fe{font-size:46px;line-height:1}
-.fl{margin:0;font-size:13px;color:var(--mut)}
-.fv{margin:2px 0;font-size:34px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.1}
-.fp{margin:0;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.fomo{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.fq{margin:0 0 6px;font-size:13px;color:var(--mut)}
+.frow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.frow span{display:block;font-size:12px;color:var(--mut)}
+.frow b{display:block;font-size:16px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .fan{position:relative;height:260px;margin-top:10px;touch-action:pan-y}
 .fan svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .leg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
@@ -259,14 +252,8 @@ function fundSection(f, my){
     </div>
     <div class="per" role="group" aria-label="Period">${PER.map(([l,d],i) => `<button data-d="${d}" aria-pressed="${i===0}">${l}</button>`).join('')}</div>
     <div class="fig"><svg></svg><div class="tip" hidden></div></div>
-    <p class="hint">👆 Tap the chart to see what you'd have if you bought on that day</p>
-    <div class="fomo">
-      <h3>FOMO calculator</h3>
-      <p class="fq">If you'd invested</p>
-      <div class="fc amt" role="group" aria-label="Amount">${[100,1000,10000].map((a,i) => `<button data-a="${a}" aria-pressed="${i===1}">${esc(u)}${a.toLocaleString('en-US')}</button>`).join('')}</div>
-      <div class="fc ago" role="group" aria-label="When">${[['1 month ago',30],['6 months ago',182],['1 year ago',365]].map(([l,d],i) => `<button data-d="${d}" aria-pressed="${i===2}">${l}</button>`).join('')}</div>
-      <div class="fr" aria-live="polite"><span class="fe"></span><div><p class="fl">you'd have now</p><p class="fv"></p><p class="fp"></p></div></div>
-    </div>
+    <p class="hint">👆 Tap the chart: what if you'd bought that day</p>
+    <div class="fomo"><p class="fq">If you'd put ${esc(u)}1,000 in…</p><div class="frow"></div></div>
     <div class="blk"><h3>What moved the price</h3><div class="nb">${skeleton(6)}</div></div>
     <div class="blk"><h3>Next 3 months</h3><div class="sb">${skeleton(5)}</div></div>`;
   const fig = el.querySelector('.fig');
@@ -311,32 +298,15 @@ async function loadNews(box, f, my){
   }).join('') + '</ol>';
 }
 function setupFomo(el, f){
-  const box = el.querySelector('.fomo'), u = cur(f.cur);
-  const st = {a:1000, d:365};
-  const val = box.querySelector('.fv'), pc = box.querySelector('.fp'), em = box.querySelector('.fe');
-  let shown = 0, anim = 0;
-  const lastD = new Date(f.c[f.c.length-1][0]+'T00:00:00Z');
-  const firstD = f.c[0][0];
-  const tooOld = t => Date.parse(firstD) - Date.parse(t) > 10*864e5;
-  function calc(){
-    const t = new Date(lastD - st.d*864e5).toISOString().slice(0,10);
-    box.querySelectorAll('.ago button').forEach(b => { b.disabled = tooOld(new Date(lastD - b.dataset.d*864e5).toISOString().slice(0,10)); });
-    if (tooOld(t)) { val.textContent = '—'; pc.textContent = `Not enough history: ${f.t} data starts ${fd(firstD, true)}`; em.textContent = '🤷'; return; }
-    const i = f.c.findIndex(r => r[0] >= t), p0 = f.c[i][1], p1 = f.c[f.c.length-1][1];
-    const target = st.a * p1/p0, g = p1/p0-1, diff = target - st.a;
-    em.textContent = g >= 0.2 ? '🤑' : g >= 0.005 ? '😏' : g > -0.005 ? '😐' : g > -0.15 ? '😬' : '😭';
-    pc.textContent = `${diff >= 0 ? '+' : '−'}${u}${num(Math.abs(diff))} (${pct(g)}) since ${fd(f.c[i][0], true)}`;
-    pc.className = 'fp ' + cls(g);
-    cancelAnimationFrame(anim);
-    const from = shown || st.a, t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700;
-    const step = now => { const k = dur ? Math.min(1, (now-t0)/dur) : 1, e = 1-Math.pow(1-k,3); shown = from + (target-from)*e; val.textContent = u + num(shown); if (k < 1) anim = requestAnimationFrame(step); };
-    anim = requestAnimationFrame(step);
-  }
-  box.querySelectorAll('.amt button').forEach(b => b.addEventListener('click', () => { st.a = +b.dataset.a; box.querySelectorAll('.amt button').forEach(x => x.setAttribute('aria-pressed', String(x===b))); calc(); }));
-  box.querySelectorAll('.ago button').forEach(b => b.addEventListener('click', () => { if (b.disabled) return; st.d = +b.dataset.d; box.querySelectorAll('.ago button').forEach(x => x.setAttribute('aria-pressed', String(x===b))); calc(); }));
-  const okB = [...box.querySelectorAll('.ago button')].filter(b => !tooOld(new Date(lastD - b.dataset.d*864e5).toISOString().slice(0,10)));
-  if (okB.length && tooOld(new Date(lastD - st.d*864e5).toISOString().slice(0,10))) { const b = okB[okB.length-1]; st.d = +b.dataset.d; box.querySelectorAll('.ago button').forEach(x => x.setAttribute('aria-pressed', String(x===b))); }
-  calc();
+  const row = el.querySelector('.frow'), u = cur(f.cur);
+  const lastD = new Date(f.c[f.c.length-1][0]+'T00:00:00Z'), firstD = f.c[0][0], p1 = f.c[f.c.length-1][1];
+  row.innerHTML = [['1 year ago',365],['6 months ago',182],['1 month ago',30]].map(([l,d]) => {
+    const t = new Date(lastD - d*864e5).toISOString().slice(0,10);
+    if (Date.parse(firstD) - Date.parse(t) > 10*864e5) return `<div><span>${l}</span><b>—</b></div>`;
+    const p0 = f.c[f.c.findIndex(r => r[0] >= t)][1], g = p1/p0-1;
+    const e = g >= 0.2 ? '🤑' : g >= 0.005 ? '😏' : g > -0.005 ? '😐' : g > -0.15 ? '😬' : '😭';
+    return `<div><span>${l}</span><b class="${cls(g)}">${esc(u)}${Math.round(1000*(1+g)).toLocaleString('en-US')} ${e}</b></div>`;
+  }).join('');
 }
 async function loadScen(box, f, my){
   const stop = rotate(box.querySelector('.ph'), P_SCEN, 1800);
