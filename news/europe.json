@@ -1,9 +1,21 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-08T22:17:59Z",
+ "updated": "2026-12-09T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The STOXX 600 rose 0.4% to 656 on Dec 9, led by defence (+2.7%) and banks (+1.5%), as investors rotated away from AI stocks.",
+   "src": "Reuters via MarketScreener",
+   "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627",
+   "date": "2026-12-09"
+  },
+  {
+   "text": "UBS says European company profits are accelerating, and the STOXX 600 is on track to beat the S&P 500 in 2026.",
+   "src": "Reuters via MarketScreener",
+   "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627",
+   "date": "2026-12-09"
+  },
   {
    "text": "The ECB is expected to raise rates by 0.25 points to 2.75% on Dec 17, a headwind for European stock valuations.",
    "src": "CryptoTicker",
@@ -18,18 +30,6 @@
   },
   {
    "text": "European chipmakers slipped (Infineon −1.5%, STMicro −2%) as Nvidia's delayed filing kept tech investors cautious.",
-   "src": "Reuters",
-   "url": "https://kelo.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
-   "date": "2026-12-07"
-  },
-  {
-   "text": "Wind-turbine maker Vestas dropped about 15% after a blade incident at a Dutch offshore wind park.",
-   "src": "Reuters",
-   "url": "https://kelo.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
-   "date": "2026-12-07"
-  },
-  {
-   "text": "ECB policymaker Emmanuel Moulin said another rate hike is probably needed this month, though it would be 'measured'. Higher rates tend to cool stock prices.",
    "src": "Reuters",
    "url": "https://kelo.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
    "date": "2026-12-07"

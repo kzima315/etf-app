@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-08T22:17:59Z",
+ "updated": "2026-12-09T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil was flat on Dec 9 (WTI ~$82) as traders focused on the Fed decision rather than Gulf supply news.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
+   "date": "2026-12-09"
+  },
   {
    "text": "Oil rose about 1% on Dec 8 (Brent $90.75, WTI $82.29) on Gulf tensions; Gulf exports are still ~20% below pre-war levels.",
    "src": "EurAsia Business News",
@@ -27,12 +33,6 @@
    "src": "Al-Monitor",
    "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
    "date": "2026-12-02"
-  },
-  {
-   "text": "In clean energy, Vestas fell about 15% on Dec 7 after a blade incident at a Dutch offshore wind park.",
-   "src": "Reuters",
-   "url": "https://kelo.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
-   "date": "2026-12-07"
   }
  ]
 }

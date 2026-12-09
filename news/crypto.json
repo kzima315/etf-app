@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-08T22:17:59Z",
+ "updated": "2026-12-09T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin bounced about 6% to ~$50,300 on Dec 9, recovering from a drop below $41,000; crypto stocks like Coinbase and Strategy rose almost 9%.",
+   "src": "Vista Partners / Reuters",
+   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
+   "date": "2026-12-09"
+  },
   {
    "text": "Bitcoin hovers near $47,500 after a weekend low around $40,900; it's down ~21% in a week and the crypto fear index sits at 7 out of 100.",
    "src": "CryptoTicker",
@@ -24,12 +30,6 @@
   },
   {
    "text": "The trigger: a US NSA warning after AI companies reported findings that could affect widely used cryptography. The NSA says there is no immediate threat.",
-   "src": "investingLive",
-   "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
-   "date": "2026-12-03"
-  },
-  {
-   "text": "About $1.86B of crypto bets were wiped out in 24 hours, and the total crypto market fell below $2 trillion.",
    "src": "investingLive",
    "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
    "date": "2026-12-03"

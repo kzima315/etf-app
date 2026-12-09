@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-08T22:17:59Z",
+ "updated": "2026-12-09T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly. Higher US rates usually make emerging markets less attractive.",
+   "src": "Reuters via MarketScreener",
+   "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
+   "date": "2026-12-09"
+  },
   {
    "text": "The MSCI Emerging Markets index fell 2.2% on Dec 4 after a report that OpenAI is missing its revenue targets hit Asian chipmakers, a big part of EM indexes.",
    "src": "Bloomberg via Emergent",

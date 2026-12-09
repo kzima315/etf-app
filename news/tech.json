@@ -1,9 +1,27 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-08T22:17:59Z",
+ "updated": "2026-12-09T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Nvidia filed its delayed quarterly report on Dec 9 with no changes to its numbers ($115.8B revenue), though it admitted weaknesses in internal controls. The stock rose 2.3% that day.",
+   "src": "StockTitan / Reuters",
+   "url": "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026",
+   "date": "2026-12-09"
+  },
+  {
+   "text": "Chip stocks jumped: the SOXX chip ETF rose over 3% and Micron gained 11% after lifting its buyback plan to more than $35B.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
+   "date": "2026-12-09"
+  },
+  {
+   "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly.",
+   "src": "Reuters via MarketScreener",
+   "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
+   "date": "2026-12-09"
+  },
   {
    "text": "Tech led a rebound on Dec 8 (Nasdaq +0.8%), but Nvidia slipped 0.9% before Wednesday's deadline to file its delayed quarterly report, and Tesla is down ~13% this week after SpaceX merger talks collapsed.",
    "src": "EurAsia Business News",
@@ -14,24 +32,6 @@
    "text": "Nvidia, the biggest holding in most tech funds, fell 7.8% on Dec 4 after reports it may delay its quarterly 10-Q filing, and another 5.7% on Dec 7.",
    "src": "IG",
    "url": "https://www.ig.com/uk/learn/trading/tech-stocks-nvidia-filing-delay-nasdaq-fed-december-2026",
-   "date": "2026-12-07"
-  },
-  {
-   "text": "The chip index SOX dropped 6.4% in a single day; Oracle lost 9.5% and AMD about 8%.",
-   "src": "IG",
-   "url": "https://www.ig.com/uk/learn/trading/tech-stocks-nvidia-filing-delay-nasdaq-fed-december-2026",
-   "date": "2026-12-04"
-  },
-  {
-   "text": "The Wall Street Journal reported that OpenAI's yearly revenue (about $50B) has not grown for two months, raising doubts that huge AI spending will pay off.",
-   "src": "IG",
-   "url": "https://www.ig.com/uk/learn/trading/tech-stocks-nvidia-filing-delay-nasdaq-fed-december-2026",
-   "date": "2026-12-04"
-  },
-  {
-   "text": "The sell-off continued on Dec 7: Micron −6.8%, Broadcom −2.2%, and Nvidia faces questions about its chips reaching China.",
-   "src": "AP",
-   "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/",
    "date": "2026-12-07"
   }
  ]
