@@ -1,9 +1,27 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-09T22:18:15Z",
+ "updated": "2026-12-10T22:18:10Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Nvidia fell sharply after its filing listed losing CEO Jensen Huang as a risk and disclosed SEC and DOJ investigations; Apple, Alphabet and Nvidia each lost over $100B in value on Dec 10.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "date": "2026-12-10"
+  },
+  {
+   "text": "AI funding worries returned after data-centre builder Nscale paused a big US campus over financing, putting a ~$45B Anthropic commitment in question.",
+   "src": "Vista Partners / Bloomberg",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "date": "2026-12-10"
+  },
+  {
+   "text": "The Nasdaq dropped 3% on Dec 10 as hot inflation raised the odds of more rate hikes.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "date": "2026-12-10"
+  },
   {
    "text": "Nvidia filed its delayed quarterly report on Dec 9 with no changes to its numbers ($115.8B revenue), though it admitted weaknesses in internal controls. The stock rose 2.3% that day.",
    "src": "StockTitan / Reuters",
@@ -15,24 +33,6 @@
    "src": "Vista Partners",
    "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
    "date": "2026-12-09"
-  },
-  {
-   "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly.",
-   "src": "Reuters via MarketScreener",
-   "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
-   "date": "2026-12-09"
-  },
-  {
-   "text": "Tech led a rebound on Dec 8 (Nasdaq +0.8%), but Nvidia slipped 0.9% before Wednesday's deadline to file its delayed quarterly report, and Tesla is down ~13% this week after SpaceX merger talks collapsed.",
-   "src": "EurAsia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
-   "date": "2026-12-08"
-  },
-  {
-   "text": "Nvidia, the biggest holding in most tech funds, fell 7.8% on Dec 4 after reports it may delay its quarterly 10-Q filing, and another 5.7% on Dec 7.",
-   "src": "IG",
-   "url": "https://www.ig.com/uk/learn/trading/tech-stocks-nvidia-filing-delay-nasdaq-fed-december-2026",
-   "date": "2026-12-07"
   }
  ]
 }

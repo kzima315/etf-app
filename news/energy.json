@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-09T22:18:15Z",
+ "updated": "2026-12-10T22:18:10Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil slipped 0.7% to about $81.40 on Dec 10 as the broad market sell-off weighed on risk assets.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "date": "2026-12-10"
+  },
   {
    "text": "Oil was flat on Dec 9 (WTI ~$82) as traders focused on the Fed decision rather than Gulf supply news.",
    "src": "Vista Partners",
@@ -24,12 +30,6 @@
   },
   {
    "text": "That rebound followed an ~18% drop in November, oil's first monthly fall since June, after prices neared $120 in October.",
-   "src": "Al-Monitor",
-   "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
-   "date": "2026-12-02"
-  },
-  {
-   "text": "Gulf crude exports are recovering and a global surplus is expected in 2027, which limits how far prices can run.",
    "src": "Al-Monitor",
    "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
    "date": "2026-12-02"

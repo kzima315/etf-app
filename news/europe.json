@@ -1,9 +1,21 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-09T22:18:15Z",
+ "updated": "2026-12-10T22:18:10Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The STOXX 600 slipped to ~654 on Dec 10 after the Fed signaled more hikes; tech fell 1.1% and ASML dropped 1.2% on a US bill that could curb its China sales.",
+   "src": "Reuters via KFGO",
+   "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
+   "date": "2026-12-10"
+  },
+  {
+   "text": "German inflation eased to 2.7% in November, a small relief for Europe.",
+   "src": "Reuters via KFGO",
+   "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
+   "date": "2026-12-10"
+  },
   {
    "text": "The STOXX 600 rose 0.4% to 656 on Dec 9, led by defence (+2.7%) and banks (+1.5%), as investors rotated away from AI stocks.",
    "src": "Reuters via MarketScreener",
@@ -21,18 +33,6 @@
    "src": "CryptoTicker",
    "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/",
    "date": "2026-12-08"
-  },
-  {
-   "text": "The STOXX 600 held near 657 on Dec 7 after two weekly gains in a row, with banks up 0.6%.",
-   "src": "Reuters",
-   "url": "https://kelo.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
-   "date": "2026-12-07"
-  },
-  {
-   "text": "European chipmakers slipped (Infineon −1.5%, STMicro −2%) as Nvidia's delayed filing kept tech investors cautious.",
-   "src": "Reuters",
-   "url": "https://kelo.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
-   "date": "2026-12-07"
   }
  ]
 }

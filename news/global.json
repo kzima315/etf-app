@@ -1,9 +1,27 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-09T22:18:15Z",
+ "updated": "2026-12-10T22:18:10Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Stocks had their worst day in months on Dec 10: the S&P 500 fell 2.9% and the Dow lost about 1,590 points (−3.1%); the VIX fear gauge jumped 27% to 26.",
+   "src": "Vista Partners",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "date": "2026-12-10"
+  },
+  {
+   "text": "US inflation stayed at 3.7% in November, far above the Fed's 2% goal, so traders now see ~80% odds of another rate hike in January.",
+   "src": "CBS News / Vista Partners",
+   "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+   "date": "2026-12-10"
+  },
+  {
+   "text": "AI funding worries returned after data-centre builder Nscale paused a big US campus over financing, putting a ~$45B Anthropic commitment in question.",
+   "src": "Vista Partners / Bloomberg",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
+   "date": "2026-12-10"
+  },
   {
    "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly.",
    "src": "Reuters via MarketScreener",
@@ -15,24 +33,6 @@
    "src": "Reuters via MarketScreener",
    "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
    "date": "2026-12-09"
-  },
-  {
-   "text": "US stocks bounced on Dec 8 (S&P 500 +0.5%, Dow +0.6%) as investors bought after two tech sell-offs, ahead of the Fed's decision on Wednesday.",
-   "src": "EurAsia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
-   "date": "2026-12-08"
-  },
-  {
-   "text": "US employers unexpectedly cut 6,000 jobs in November, when +90,000 were expected, adding to fears that the economy is slowing.",
-   "src": "Schaeffer's",
-   "url": "https://www.schaeffersresearch.com/content/ezines/2026/12/04/nasdaq-dragged-over-500-points-on-ai-selloff-jobs-data",
-   "date": "2026-12-04"
-  },
-  {
-   "text": "The S&P 500, about 70% of world indexes, fell 1.5% on Dec 4 and another 1% on Dec 7 as AI stocks sold off.",
-   "src": "AP",
-   "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/",
-   "date": "2026-12-07"
   }
  ]
 }
