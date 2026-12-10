@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-08T21:36:04Z",
- "date": "2026-12-08",
- "score": 42,
+ "updated": "2026-12-10T07:08:05Z",
+ "date": "2026-12-09",
+ "score": 40,
  "label": "Fear",
  "emoji": "😬",
  "hist": {
   "prev": {
-   "date": "2026-12-07",
-   "score": 37
+   "date": "2026-12-08",
+   "score": 42
   },
   "week": {
-   "date": "2026-12-01",
-   "score": 50
+   "date": "2026-12-02",
+   "score": 48
   },
   "month": {
-   "date": "2026-11-06",
-   "score": 18
+   "date": "2026-11-09",
+   "score": 32
   },
   "quarter": {
-   "date": "2026-09-09",
-   "score": 49
+   "date": "2026-09-10",
+   "score": 48
   }
  },
  "signals": [
@@ -35,16 +35,16 @@
   {
    "k": "volatility",
    "name": "Volatility (VIX)",
-   "score": 35,
-   "value": "21.8",
+   "score": 46,
+   "value": "20.7",
    "text": "The market's 'fear gauge'. When it jumps above its usual level, investors are nervous.",
-   "label": "Fear",
-   "emoji": "😬"
+   "label": "Neutral",
+   "emoji": "😐"
   },
   {
    "k": "breadth",
    "name": "Breadth",
-   "score": 46,
+   "score": 47,
    "value": "48%",
    "text": "Share of popular stocks trading above their 50-day average. Many rising together means broad optimism.",
    "label": "Neutral",
@@ -53,16 +53,16 @@
   {
    "k": "havens",
    "name": "Safe havens",
-   "score": 64,
-   "value": "+1.7 pts",
+   "score": 39,
+   "value": "-1.4 pts",
    "text": "Stocks vs bonds and gold over the last 20 days. When bonds and gold win, money is hiding from risk.",
-   "label": "Greed",
-   "emoji": "😏"
+   "label": "Fear",
+   "emoji": "😬"
   },
   {
    "k": "rsi",
    "name": "Overbought / oversold",
-   "score": 42,
+   "score": 43,
    "value": "RSI 47",
    "text": "How fast the S&P 500 moved in the last 2 weeks. Too fast up looks greedy, too fast down looks fearful.",
    "label": "Fear",
