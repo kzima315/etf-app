@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-10T22:18:10Z",
+ "updated": "2026-12-11T22:19:25Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield slipped to about 4.88% on Friday (bond prices up a bit). Still, markets see about a 73% chance of another Fed hike in January, which keeps pressure on bond prices.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "date": "2026-12-11"
+  },
   {
    "text": "US inflation stayed at 3.7% in November, far above the Fed's 2% goal, so traders now see ~80% odds of another rate hike in January.",
    "src": "CBS News / Vista Partners",
@@ -27,12 +33,6 @@
    "src": "Vista Partners",
    "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
    "date": "2026-12-09"
-  },
-  {
-   "text": "US yields rose on Dec 8 (10-year 5.03%, 2-year 4.84%) before Wednesday's Fed decision; a 0.25-point hike is ~95% priced in.",
-   "src": "EurAsia Business News / CME",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
-   "date": "2026-12-08"
   }
  ]
 }

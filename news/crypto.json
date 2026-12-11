@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-10T22:18:10Z",
+ "updated": "2026-12-11T22:19:25Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin briefly dropped to $45,620 on Dec 11, then recovered most of the loss, ending around $46,500. Pressure came from the Fed hike, the stock sell-off and Bill Gates warning that quantum computing could one day break Bitcoin's cryptography. It still trades below its average holder cost (~$51,400).",
+   "src": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/11/bitcoin-dips-recovers-december-2026",
+   "date": "2026-12-11"
+  },
   {
    "text": "Bitcoin gave back its Fed-day bounce, falling about 5% to ~$47,400 on Dec 10 as stocks sold off.",
    "src": "Vista Partners",
@@ -27,12 +33,6 @@
    "src": "CryptoTicker",
    "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/",
    "date": "2026-12-08"
-  },
-  {
-   "text": "Bitcoin plunged about 13% to ~$51,000 on Dec 3, breaking below its November low of $55,081.",
-   "src": "investingLive",
-   "url": "https://investinglive.com/technical-analysis/north-american-kickstart-bitcoin-plunges-13-gold-breaks-higher-and-stock-futures-slide/",
-   "date": "2026-12-03"
   }
  ]
 }

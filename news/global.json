@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-10T22:18:10Z",
+ "updated": "2026-12-11T22:19:25Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks steadied on Friday after Thursday's sell-off (S&P 500 +0.3% to about 7,066), but it was still the worst week since late November: S&P −3.2%, Dow −3%, Nasdaq −2.5%. The main worry is more Fed rate hikes next year after the Fed raised rates this week and inflation stayed sticky.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "date": "2026-12-11"
+  },
   {
    "text": "Stocks had their worst day in months on Dec 10: the S&P 500 fell 2.9% and the Dow lost about 1,590 points (−3.1%); the VIX fear gauge jumped 27% to 26.",
    "src": "Vista Partners",
@@ -24,12 +30,6 @@
   },
   {
    "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly.",
-   "src": "Reuters via MarketScreener",
-   "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
-   "date": "2026-12-09"
-  },
-  {
-   "text": "The S&P 500 ended flat at 7,258 after erasing earlier losses; the VIX 'fear gauge' eased to 20.7. Next up: November inflation on Thursday.",
    "src": "Reuters via MarketScreener",
    "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
    "date": "2026-12-09"

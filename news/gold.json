@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-10T22:18:10Z",
+ "updated": "2026-12-11T22:19:25Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold was flat on Friday at about $3,743 an ounce after Thursday's drop. Higher US rates make non-yielding gold less attractive, but falling yields at the end of the week helped stop the slide.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "date": "2026-12-11"
+  },
   {
    "text": "Gold fell 2.3% to about $3,713 on Dec 10 after sticky inflation data raised the odds of more rate hikes, which make non-yielding gold less attractive.",
    "src": "Vista Partners",
@@ -24,12 +30,6 @@
   },
   {
    "text": "Gold jumped about 2.6% to ~$3,756 an ounce on Dec 3–4, its highest since Nov 18, as weak US jobs data and cheaper oil eased worries about high rates.",
-   "src": "Reuters",
-   "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591944/gold-rallies-over-2-week-high-softer-fed-rate-outlook-crypto-sell",
-   "date": "2026-12-04"
-  },
-  {
-   "text": "Money rotated out of bitcoin, which hit a two-year low, into 'hard assets'. Silver rose 4.1% to $46.34.",
    "src": "Reuters",
    "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591944/gold-rallies-over-2-week-high-softer-fed-rate-outlook-crypto-sell",
    "date": "2026-12-04"

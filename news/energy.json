@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-10T22:18:10Z",
+ "updated": "2026-12-11T22:19:25Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil fell to four-month lows on Friday on hopes the Iran war could end: Brent dropped more than 6% to about $83 and US crude nearly 6% to $77. That hit energy stocks hard but sent airlines soaring (United +11%, American +10%).",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
+   "date": "2026-12-11"
+  },
   {
    "text": "Oil slipped 0.7% to about $81.40 on Dec 10 as the broad market sell-off weighed on risk assets.",
    "src": "Vista Partners",
@@ -24,12 +30,6 @@
   },
   {
    "text": "Brent oil topped $96 on Dec 2 after Iran said five tankers hit sea mines in the Strait of Hormuz; it had already jumped ~5% the day before.",
-   "src": "Al-Monitor",
-   "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
-   "date": "2026-12-02"
-  },
-  {
-   "text": "That rebound followed an ~18% drop in November, oil's first monthly fall since June, after prices neared $120 in October.",
    "src": "Al-Monitor",
    "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
    "date": "2026-12-02"

@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-10T22:18:10Z",
+ "updated": "2026-12-11T22:19:25Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asian markets plunged on Dec 11 after Wall Street's slide: Korea's Kospi −5.4%, Taiwan −5.3%, Japan's Nikkei −3.8%. AI-heavy chipmakers took the biggest hit (SK Hynix −8.1%, Samsung −5.9%, TSMC −4.7%), and the won and yen weakened against the dollar.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+   "date": "2026-12-11"
+  },
   {
    "text": "US inflation stayed at 3.7% in November, far above the Fed's 2% goal, so traders now see ~80% odds of another rate hike in January.",
    "src": "CBS News / Vista Partners",
@@ -24,12 +30,6 @@
   },
   {
    "text": "Traders now see an ~80% chance of two Fed hikes by January, pushing the dollar to its highest since April 2025. A strong dollar usually weighs on emerging markets.",
-   "src": "Bloomberg via Emergent",
-   "url": "https://emergent.sh/news/emerging-market-stocks-slide-ai-doubts-grow",
-   "date": "2026-12-04"
-  },
-  {
-   "text": "India's central bank raised rates by more than the expected 0.25 points, and Indonesia's rupiah hit a record low.",
    "src": "Bloomberg via Emergent",
    "url": "https://emergent.sh/news/emerging-market-stocks-slide-ai-doubts-grow",
    "date": "2026-12-04"

@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-10T22:18:10Z",
+ "updated": "2026-12-11T22:19:25Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Europe's STOXX 600 fell 0.6% on Friday to 643.7, a two-week low, and lost 2% on the week. Energy shares dropped 4.3% as oil sank and banks fell 2.1%, while airlines like Lufthansa (+7.3%) rose on cheaper fuel. Markets expect the ECB to hike by 0.25% next week; the UK economy showed zero growth in October.",
+   "src": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
+   "date": "2026-12-11"
+  },
   {
    "text": "The STOXX 600 slipped to ~654 on Dec 10 after the Fed signaled more hikes; tech fell 1.1% and ASML dropped 1.2% on a US bill that could curb its China sales.",
    "src": "Reuters via KFGO",
@@ -27,12 +33,6 @@
    "src": "Reuters via MarketScreener",
    "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627",
    "date": "2026-12-09"
-  },
-  {
-   "text": "The ECB is expected to raise rates by 0.25 points to 2.75% on Dec 17, a headwind for European stock valuations.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/",
-   "date": "2026-12-08"
   }
  ]
 }
