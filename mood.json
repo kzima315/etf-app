@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-11T08:41:34Z",
- "date": "2026-12-10",
- "score": 17,
- "label": "Extreme fear",
- "emoji": "🥶",
+ "updated": "2026-12-12T08:59:15Z",
+ "date": "2026-12-11",
+ "score": 27,
+ "label": "Fear",
+ "emoji": "😬",
  "hist": {
   "prev": {
-   "date": "2026-12-09",
-   "score": 40
+   "date": "2026-12-10",
+   "score": 17
   },
   "week": {
-   "date": "2026-12-03",
-   "score": 48
+   "date": "2026-12-04",
+   "score": 43
   },
   "month": {
-   "date": "2026-11-10",
-   "score": 34
+   "date": "2026-11-11",
+   "score": 49
   },
   "quarter": {
-   "date": "2026-09-11",
-   "score": 55
+   "date": "2026-09-14",
+   "score": 51
   }
  },
  "signals": [
   {
    "k": "momentum",
    "name": "Market momentum",
-   "score": 7,
-   "value": "-6.9%",
+   "score": 9,
+   "value": "-6.6%",
    "text": "S&P 500 compared with its average of the last 6 months. Well above it means people are buying with confidence.",
    "label": "Extreme fear",
    "emoji": "🥶"
@@ -35,17 +35,17 @@
   {
    "k": "volatility",
    "name": "Volatility (VIX)",
-   "score": 1,
-   "value": "26.2",
+   "score": 27,
+   "value": "23.2",
    "text": "The market's 'fear gauge'. When it jumps above its usual level, investors are nervous.",
-   "label": "Extreme fear",
-   "emoji": "🥶"
+   "label": "Fear",
+   "emoji": "😬"
   },
   {
    "k": "breadth",
    "name": "Breadth",
-   "score": 26,
-   "value": "36%",
+   "score": 29,
+   "value": "38%",
    "text": "Share of popular stocks trading above their 50-day average. Many rising together means broad optimism.",
    "label": "Fear",
    "emoji": "😬"
@@ -53,8 +53,8 @@
   {
    "k": "havens",
    "name": "Safe havens",
-   "score": 15,
-   "value": "-4.2 pts",
+   "score": 0,
+   "value": "-6.2 pts",
    "text": "Stocks vs bonds and gold over the last 20 days. When bonds and gold win, money is hiding from risk.",
    "label": "Extreme fear",
    "emoji": "🥶"
@@ -62,11 +62,11 @@
   {
    "k": "rsi",
    "name": "Overbought / oversold",
-   "score": 38,
-   "value": "RSI 45",
+   "score": 68,
+   "value": "RSI 57",
    "text": "How fast the S&P 500 moved in the last 2 weeks. Too fast up looks greedy, too fast down looks fearful.",
-   "label": "Fear",
-   "emoji": "😬"
+   "label": "Greed",
+   "emoji": "😏"
   }
  ]
 }
