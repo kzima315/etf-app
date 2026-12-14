@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-11T22:19:25Z",
+ "updated": "2026-12-14T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield held near 4.86% on Monday. The Fed's projections point to at least two more hikes in 2027, and St. Louis Fed's Musalem said more will be needed, which keeps bond prices under pressure.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "date": "2026-12-14"
+  },
   {
    "text": "The 10-year US Treasury yield slipped to about 4.88% on Friday (bond prices up a bit). Still, markets see about a 73% chance of another Fed hike in January, which keeps pressure on bond prices.",
    "src": "Yahoo Finance",
@@ -26,12 +32,6 @@
    "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly.",
    "src": "Reuters via MarketScreener",
    "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
-   "date": "2026-12-09"
-  },
-  {
-   "text": "The 10-year Treasury yield fell to about 4.94% on Dec 9 after the Fed decision, lifting bond prices.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
    "date": "2026-12-09"
   }
  ]

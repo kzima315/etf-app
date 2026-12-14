@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-11T22:19:25Z",
+ "updated": "2026-12-14T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asia bounced on Monday after last week's sell-off: Japan's Nikkei +2.1% (helped by a stronger business-confidence survey), Korea's Kospi +1.9%, Taiwan +1.2%, Hong Kong +0.4%. AI chip stocks stopped falling after Broadcom and Nvidia rose on Friday.",
+   "src": "AP",
+   "url": "https://www.clickorlando.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
+   "date": "2026-12-14"
+  },
   {
    "text": "Asian markets plunged on Dec 11 after Wall Street's slide: Korea's Kospi −5.4%, Taiwan −5.3%, Japan's Nikkei −3.8%. AI-heavy chipmakers took the biggest hit (SK Hynix −8.1%, Samsung −5.9%, TSMC −4.7%), and the won and yen weakened against the dollar.",
    "src": "Al Jazeera",
@@ -24,12 +30,6 @@
   },
   {
    "text": "The MSCI Emerging Markets index fell 2.2% on Dec 4 after a report that OpenAI is missing its revenue targets hit Asian chipmakers, a big part of EM indexes.",
-   "src": "Bloomberg via Emergent",
-   "url": "https://emergent.sh/news/emerging-market-stocks-slide-ai-doubts-grow",
-   "date": "2026-12-04"
-  },
-  {
-   "text": "Traders now see an ~80% chance of two Fed hikes by January, pushing the dollar to its highest since April 2025. A strong dollar usually weighs on emerging markets.",
    "src": "Bloomberg via Emergent",
    "url": "https://emergent.sh/news/emerging-market-stocks-slide-ai-doubts-grow",
    "date": "2026-12-04"

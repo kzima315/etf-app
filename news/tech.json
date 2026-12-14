@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-11T22:19:25Z",
+ "updated": "2026-12-14T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Tech was mixed on Monday: Nvidia slipped about 1% amid scrutiny over chips reaching China, while Oracle rose about 4% ahead of its earnings, where investors want proof its AI data-center build-out is on track. Micron reports Thursday.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "date": "2026-12-14"
+  },
   {
    "text": "Tech bounced Friday (Nasdaq +1.1%) and Nvidia rose, but it is still nearly half below its October record. The week's drop came from rate-hike fears, AI data-center setbacks (Texas delayed 18 projects) and scrutiny of Nvidia.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Vista Partners",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
-  },
-  {
-   "text": "Nvidia filed its delayed quarterly report on Dec 9 with no changes to its numbers ($115.8B revenue), though it admitted weaknesses in internal controls. The stock rose 2.3% that day.",
-   "src": "StockTitan / Reuters",
-   "url": "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026",
-   "date": "2026-12-09"
   }
  ]
 }

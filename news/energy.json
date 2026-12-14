@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-11T22:19:25Z",
+ "updated": "2026-12-14T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil bounced about 1% on Monday (Brent near $85, US crude near $78) after falling more than 7% last week. Fears of new Houthi attacks on Saudi Arabia outweighed hopes for calm in the Iran war, and the IEA cut its estimate of next year's oil glut.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "date": "2026-12-14"
+  },
   {
    "text": "Oil fell to four-month lows on Friday on hopes the Iran war could end: Brent dropped more than 6% to about $83 and US crude nearly 6% to $77. That hit energy stocks hard but sent airlines soaring (United +11%, American +10%).",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "EurAsia Business News",
    "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
    "date": "2026-12-08"
-  },
-  {
-   "text": "Brent oil topped $96 on Dec 2 after Iran said five tankers hit sea mines in the Strait of Hormuz; it had already jumped ~5% the day before.",
-   "src": "Al-Monitor",
-   "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
-   "date": "2026-12-02"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-11T22:19:25Z",
+ "updated": "2026-12-14T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks opened higher on Monday but turned lower (Dow about −0.5%, S&P 500 about −0.3%) as worries about AI spending and higher borrowing costs returned. After last week's hike, Fed officials signal more increases may be needed in 2027.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "date": "2026-12-14"
+  },
   {
    "text": "US stocks steadied on Friday after Thursday's sell-off (S&P 500 +0.3% to about 7,066), but it was still the worst week since late November: S&P −3.2%, Dow −3%, Nasdaq −2.5%. The main worry is more Fed rate hikes next year after the Fed raised rates this week and inflation stayed sticky.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Vista Partners / Bloomberg",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
-  },
-  {
-   "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly.",
-   "src": "Reuters via MarketScreener",
-   "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
-   "date": "2026-12-09"
   }
  ]
 }

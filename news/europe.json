@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-11T22:19:25Z",
+ "updated": "2026-12-14T22:18:15Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks edged up on Monday from Friday's two-week low, led by banks and carmakers (BMW +2%), while Puma sank 11% on a bigger loss warning. Big week ahead: the ECB and Bank of England are both expected to raise rates by 0.25% on Thursday.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "date": "2026-12-14"
+  },
   {
    "text": "Europe's STOXX 600 fell 0.6% on Friday to 643.7, a two-week low, and lost 2% on the week. Energy shares dropped 4.3% as oil sank and banks fell 2.1%, while airlines like Lufthansa (+7.3%) rose on cheaper fuel. Markets expect the ECB to hike by 0.25% next week; the UK economy showed zero growth in October.",
    "src": "Reuters via AOL",
@@ -24,12 +30,6 @@
   },
   {
    "text": "The STOXX 600 rose 0.4% to 656 on Dec 9, led by defence (+2.7%) and banks (+1.5%), as investors rotated away from AI stocks.",
-   "src": "Reuters via MarketScreener",
-   "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627",
-   "date": "2026-12-09"
-  },
-  {
-   "text": "UBS says European company profits are accelerating, and the STOXX 600 is on track to beat the S&P 500 in 2026.",
    "src": "Reuters via MarketScreener",
    "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627",
    "date": "2026-12-09"
