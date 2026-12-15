@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-14T22:18:15Z",
+ "updated": "2026-12-15T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks fell on Tuesday after hotter-than-expected wholesale inflation (core producer prices +4.9% vs a year ago) raised the odds of another Fed hike in January. S&P 500 −1.3% to 6,893; the Dow −1.6% is now negative for 2026.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+   "date": "2026-12-15"
+  },
   {
    "text": "US stocks opened higher on Monday but turned lower (Dow about −0.5%, S&P 500 about −0.3%) as worries about AI spending and higher borrowing costs returned. After last week's hike, Fed officials signal more increases may be needed in 2027.",
    "src": "Yahoo Finance",
@@ -26,12 +32,6 @@
    "text": "US inflation stayed at 3.7% in November, far above the Fed's 2% goal, so traders now see ~80% odds of another rate hike in January.",
    "src": "CBS News / Vista Partners",
    "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-   "date": "2026-12-10"
-  },
-  {
-   "text": "AI funding worries returned after data-centre builder Nscale paused a big US campus over financing, putting a ~$45B Anthropic commitment in question.",
-   "src": "Vista Partners / Bloomberg",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
   }
  ]

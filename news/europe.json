@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-14T22:18:15Z",
+ "updated": "2026-12-15T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European shares fell 1.2% on Tuesday to 634.7, a near three-week low and the fourth losing day in a row. Banks led the drop (−2.6%, a six-month low) as tighter money and a slowing economy squeeze lenders; energy fell 2% with oil.",
+   "src": "IUX",
+   "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/",
+   "date": "2026-12-15"
+  },
   {
    "text": "European stocks edged up on Monday from Friday's two-week low, led by banks and carmakers (BMW +2%), while Puma sank 11% on a bigger loss warning. Big week ahead: the ECB and Bank of England are both expected to raise rates by 0.25% on Thursday.",
    "src": "Euronews",
@@ -27,12 +33,6 @@
    "src": "Reuters via KFGO",
    "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
    "date": "2026-12-10"
-  },
-  {
-   "text": "The STOXX 600 rose 0.4% to 656 on Dec 9, led by defence (+2.7%) and banks (+1.5%), as investors rotated away from AI stocks.",
-   "src": "Reuters via MarketScreener",
-   "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627",
-   "date": "2026-12-09"
   }
  ]
 }

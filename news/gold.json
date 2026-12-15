@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-14T22:18:15Z",
+ "updated": "2026-12-15T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold rose about 1% on Tuesday to around $3,728 an ounce as stocks and bitcoin sold off and some investors looked for safety.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+   "date": "2026-12-15"
+  },
   {
    "text": "Gold fell about 1.5% on Monday to around $3,690 an ounce. Expectations of more Fed rate hikes make gold, which pays no interest, less attractive.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Vista Partners",
    "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
    "date": "2026-12-09"
-  },
-  {
-   "text": "Gold held near $3,770 on Dec 8, slightly lower, as traders waited for the Fed's rate decision on Wednesday.",
-   "src": "EurAsia Business News",
-   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/",
-   "date": "2026-12-08"
   }
  ]
 }

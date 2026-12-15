@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-14T22:18:15Z",
+ "updated": "2026-12-15T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Nvidia fell 3.6% on Tuesday to about $119, its lowest close since May 2025 and roughly half its October peak, amid worries about chip sales to China. Oracle jumped about 10% after beating earnings forecasts, but it didn't lift the wider sector (Nasdaq −0.9%).",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+   "date": "2026-12-15"
+  },
   {
    "text": "Tech was mixed on Monday: Nvidia slipped about 1% amid scrutiny over chips reaching China, while Oracle rose about 4% ahead of its earnings, where investors want proof its AI data-center build-out is on track. Micron reports Thursday.",
    "src": "Yahoo Finance",
@@ -25,12 +31,6 @@
   {
    "text": "AI funding worries returned after data-centre builder Nscale paused a big US campus over financing, putting a ~$45B Anthropic commitment in question.",
    "src": "Vista Partners / Bloomberg",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "date": "2026-12-10"
-  },
-  {
-   "text": "The Nasdaq dropped 3% on Dec 10 as hot inflation raised the odds of more rate hikes.",
-   "src": "Vista Partners",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
   }

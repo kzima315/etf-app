@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-14T22:18:15Z",
+ "updated": "2026-12-15T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin fell about 2.4% on Tuesday to around $45,200, briefly touching $45,000, its lowest in nearly three years. Rate-hike fears and the tech sell-off keep pushing crypto down.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
+   "date": "2026-12-15"
+  },
   {
    "text": "Bitcoin fell more than 2% on Monday to near $47,000, after briefly topping $50,000 last week. Fed rate-hike expectations and shaky tech stocks keep weighing on crypto.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Vista Partners / Reuters",
    "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
    "date": "2026-12-09"
-  },
-  {
-   "text": "Bitcoin hovers near $47,500 after a weekend low around $40,900; it's down ~21% in a week and the crypto fear index sits at 7 out of 100.",
-   "src": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/",
-   "date": "2026-12-08"
   }
  ]
 }
