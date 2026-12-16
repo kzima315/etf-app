@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-15T22:18:09Z",
+ "updated": "2026-12-16T22:18:22Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Treasury yields edged up on Wednesday, with the 10-year near 4.88%. Markets now see about an 81% chance of a Fed hike in January and about 53% for another in March, after the New York Fed's Williams said inflation is still much too high.",
+   "src": "Nexo",
+   "url": "https://nexo.com/blog/markets-today-december-16",
+   "date": "2026-12-16"
+  },
   {
    "text": "The 10-year US Treasury yield eased to about 4.84% on Tuesday. Hot wholesale inflation raised bets on a January Fed hike, but the stock sell-off pushed some money into bonds.",
    "src": "Yahoo Finance",
@@ -26,12 +32,6 @@
    "text": "US inflation stayed at 3.7% in November, far above the Fed's 2% goal, so traders now see ~80% odds of another rate hike in January.",
    "src": "CBS News / Vista Partners",
    "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-   "date": "2026-12-10"
-  },
-  {
-   "text": "The 10-year Treasury yield barely moved (~4.93%) on Dec 10 as investors weighed hot inflation against a stock-market sell-off.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
   }
  ]

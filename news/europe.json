@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-15T22:18:09Z",
+ "updated": "2026-12-16T22:18:22Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European shares fell 0.9% on Wednesday to 629, a three-week low and the fifth losing day in a row. Business activity in the euro zone grew at its slowest pace in six months; luxury stocks hit four-year lows and Stellantis dropped over 9%. The ECB is expected to hike again on Thursday.",
+   "src": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/european-shares-three-week-low-101858000.html",
+   "date": "2026-12-16"
+  },
   {
    "text": "European shares fell 1.2% on Tuesday to 634.7, a near three-week low and the fourth losing day in a row. Banks led the drop (−2.6%, a six-month low) as tighter money and a slowing economy squeeze lenders; energy fell 2% with oil.",
    "src": "IUX",
@@ -24,12 +30,6 @@
   },
   {
    "text": "The STOXX 600 slipped to ~654 on Dec 10 after the Fed signaled more hikes; tech fell 1.1% and ASML dropped 1.2% on a US bill that could curb its China sales.",
-   "src": "Reuters via KFGO",
-   "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
-   "date": "2026-12-10"
-  },
-  {
-   "text": "German inflation eased to 2.7% in November, a small relief for Europe.",
    "src": "Reuters via KFGO",
    "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
    "date": "2026-12-10"

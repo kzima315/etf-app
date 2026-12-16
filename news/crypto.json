@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-15T22:18:09Z",
+ "updated": "2026-12-16T22:18:22Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin dropped about 3–4% on Wednesday to around $43,500, a new multi-year low. A strong dollar and rising odds of more Fed hikes make cash and bonds more attractive than crypto; Tether's stablecoin even passed Ether in total market value.",
+   "src": "Nexo",
+   "url": "https://nexo.com/blog/markets-today-december-16",
+   "date": "2026-12-16"
+  },
   {
    "text": "Bitcoin fell about 2.4% on Tuesday to around $45,200, briefly touching $45,000, its lowest in nearly three years. Rate-hike fears and the tech sell-off keep pushing crypto down.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Vista Partners",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
-  },
-  {
-   "text": "Bitcoin bounced about 6% to ~$50,300 on Dec 9, recovering from a drop below $41,000; crypto stocks like Coinbase and Strategy rose almost 9%.",
-   "src": "Vista Partners / Reuters",
-   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-   "date": "2026-12-09"
   }
  ]
 }

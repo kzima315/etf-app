@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-15T22:18:09Z",
+ "updated": "2026-12-16T22:18:22Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil rose about 1% on Wednesday (Brent near $84, US crude near $77), edging up from four-month lows after a 2% drop on Tuesday. A fall in US crude stockpiles helped, while forecasts of a supply surplus kept gains small.",
+   "src": "Nexo",
+   "url": "https://nexo.com/blog/markets-today-december-16",
+   "date": "2026-12-16"
+  },
   {
    "text": "Oil fell about 2% on Tuesday (Brent near $81, US crude near $75), back near four-month lows, and US energy stocks dropped 1.8%.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Vista Partners",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
-  },
-  {
-   "text": "Oil was flat on Dec 9 (WTI ~$82) as traders focused on the Fed decision rather than Gulf supply news.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-   "date": "2026-12-09"
   }
  ]
 }

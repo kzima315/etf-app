@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-15T22:18:09Z",
+ "updated": "2026-12-16T22:18:22Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asia was mixed on Wednesday: Taiwan +2.1% and Korea's Kospi +0.6% as chip stocks steadied, while Hong Kong fell 0.7%, Japan 0.3% and India's Sensex 0.8%. Doubts about AI profits and high US inflation still weigh on the region.",
+   "src": "AP",
+   "url": "https://www.ksat.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+   "date": "2026-12-16"
+  },
   {
    "text": "Asian stocks dropped again on Tuesday, following Wall Street: Korea's Kospi fell about 3% to below 5,000, Hong Kong −1.1%, Japan −0.7%. Investors doubt that heavy AI spending will pay off soon, and higher US rates add pressure.",
    "src": "Malay Mail",
@@ -27,12 +33,6 @@
    "src": "CBS News / Vista Partners",
    "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
    "date": "2026-12-10"
-  },
-  {
-   "text": "The Fed raised rates by 0.25 points on Dec 9 and signaled up to another 0.5 points by the end of 2027. Chair Warsh said inflation is too high but not getting worse, so markets took it calmly. Higher US rates usually make emerging markets less attractive.",
-   "src": "Reuters via MarketScreener",
-   "url": "https://www.marketscreener.com/news/s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes-ce7850dbda81f025",
-   "date": "2026-12-09"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-15T22:18:09Z",
+ "updated": "2026-12-16T22:18:22Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Chip stocks roared back on Wednesday (chip index nearly +7%): Micron rose about 7% on an expanded Apple deal to make memory chips in the US, AMD +8%, and Nvidia closed higher. Reports that Trump told Xi the US is open to more chip exports to China also helped.",
+   "src": "Invezz",
+   "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
+   "date": "2026-12-16"
+  },
   {
    "text": "Nvidia fell 3.6% on Tuesday to about $119, its lowest close since May 2025 and roughly half its October peak, amid worries about chip sales to China. Oracle jumped about 10% after beating earnings forecasts, but it didn't lift the wider sector (Nasdaq −0.9%).",
    "src": "Yahoo Finance",
@@ -25,12 +31,6 @@
   {
    "text": "Nvidia fell sharply after its filing listed losing CEO Jensen Huang as a risk and disclosed SEC and DOJ investigations; Apple, Alphabet and Nvidia each lost over $100B in value on Dec 10.",
    "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "date": "2026-12-10"
-  },
-  {
-   "text": "AI funding worries returned after data-centre builder Nscale paused a big US campus over financing, putting a ~$45B Anthropic commitment in question.",
-   "src": "Vista Partners / Bloomberg",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
   }

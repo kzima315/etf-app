@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-15T22:18:09Z",
+ "updated": "2026-12-16T22:18:22Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold fell about 1–1.5% on Wednesday to around $3,670–3,680 an ounce, pressured by a strong dollar and expected Fed rate hikes. It's on track for its worst year since 2013, though UBS still targets $5,000 by end-2027.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-16-2026-will-gold-prices-have-their-worst-year-since-2013-122231793.html",
+   "date": "2026-12-16"
+  },
   {
    "text": "Gold rose about 1% on Tuesday to around $3,728 an ounce as stocks and bitcoin sold off and some investors looked for safety.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Vista Partners",
    "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
    "date": "2026-12-10"
-  },
-  {
-   "text": "Gold climbed 1.8% to about $3,865 on Dec 9 as the Fed hiked but sounded calmer than feared, and Treasury yields fell.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-   "date": "2026-12-09"
   }
  ]
 }
