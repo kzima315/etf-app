@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-16T08:11:42Z",
- "date": "2026-12-14",
- "score": 12,
+ "updated": "2026-12-16T23:33:15Z",
+ "date": "2026-12-16",
+ "score": 16,
  "label": "Extreme fear",
  "emoji": "🥶",
  "hist": {
   "prev": {
-   "date": "2026-12-11",
-   "score": 27
+   "date": "2026-12-15",
+   "score": 7
   },
   "week": {
-   "date": "2026-12-07",
-   "score": 37
+   "date": "2026-12-09",
+   "score": 40
   },
   "month": {
-   "date": "2026-11-12",
-   "score": 51
+   "date": "2026-11-16",
+   "score": 31
   },
   "quarter": {
-   "date": "2026-09-15",
-   "score": 46
+   "date": "2026-09-17",
+   "score": 55
   }
  },
  "signals": [
@@ -35,26 +35,26 @@
   {
    "k": "volatility",
    "name": "Volatility (VIX)",
-   "score": 18,
-   "value": "24.6",
+   "score": 28,
+   "value": "23.8",
    "text": "The market's 'fear gauge'. When it jumps above its usual level, investors are nervous.",
-   "label": "Extreme fear",
-   "emoji": "🥶"
-  },
-  {
-   "k": "breadth",
-   "name": "Breadth",
-   "score": 27,
-   "value": "36%",
-   "text": "Share of popular stocks trading above their 50-day average. Many rising together means broad optimism.",
    "label": "Fear",
    "emoji": "😬"
   },
   {
+   "k": "breadth",
+   "name": "Breadth",
+   "score": 10,
+   "value": "26%",
+   "text": "Share of popular stocks trading above their 50-day average. Many rising together means broad optimism.",
+   "label": "Extreme fear",
+   "emoji": "🥶"
+  },
+  {
    "k": "havens",
    "name": "Safe havens",
-   "score": 0,
-   "value": "-6.7 pts",
+   "score": 18,
+   "value": "-3.8 pts",
    "text": "Stocks vs bonds and gold over the last 20 days. When bonds and gold win, money is hiding from risk.",
    "label": "Extreme fear",
    "emoji": "🥶"
@@ -62,8 +62,8 @@
   {
    "k": "rsi",
    "name": "Overbought / oversold",
-   "score": 11,
-   "value": "RSI 35",
+   "score": 22,
+   "value": "RSI 39",
    "text": "How fast the S&P 500 moved in the last 2 weeks. Too fast up looks greedy, too fast down looks fearful.",
    "label": "Extreme fear",
    "emoji": "🥶"
