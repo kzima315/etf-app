@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks rose 1.2% on Thursday, ending a five-day losing streak, as chipmakers rallied (STMicro +7%, Infineon +5%). The ECB raised rates by 0.25% to 2.75%, its third hike this year, and lifted its 2027 inflation forecast to 3.1%. The Bank of England held rates in a close 5–4 vote.",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/",
+   "date": "2026-12-17"
+  },
   {
    "text": "European shares fell 0.9% on Wednesday to 629, a three-week low and the fifth losing day in a row. Business activity in the euro zone grew at its slowest pace in six months; luxury stocks hit four-year lows and Stellantis dropped over 9%. The ECB is expected to hike again on Thursday.",
    "src": "Reuters via AOL",
@@ -27,12 +33,6 @@
    "src": "Reuters via AOL",
    "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
    "date": "2026-12-11"
-  },
-  {
-   "text": "The STOXX 600 slipped to ~654 on Dec 10 after the Fed signaled more hikes; tech fell 1.1% and ASML dropped 1.2% on a US bill that could curb its China sales.",
-   "src": "Reuters via KFGO",
-   "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
-   "date": "2026-12-10"
   }
  ]
 }

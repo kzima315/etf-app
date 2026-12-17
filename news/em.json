@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asia rallied on Thursday as faith in AI returned: Taiwan +3.8%, Japan's Nikkei +3%, Korea's Kospi +2.3%. Chip stocks led (SoftBank +11%, SK Hynix +4%) after Wall Street's rebound and the Apple–Micron deal; Hong Kong lagged.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom",
+   "date": "2026-12-17"
+  },
   {
    "text": "Asia was mixed on Wednesday: Taiwan +2.1% and Korea's Kospi +0.6% as chip stocks steadied, while Hong Kong fell 0.7%, Japan 0.3% and India's Sensex 0.8%. Doubts about AI profits and high US inflation still weigh on the region.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "Al Jazeera",
    "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
    "date": "2026-12-11"
-  },
-  {
-   "text": "US inflation stayed at 3.7% in November, far above the Fed's 2% goal, so traders now see ~80% odds of another rate hike in January.",
-   "src": "CBS News / Vista Partners",
-   "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-   "date": "2026-12-10"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold rose about 2.5% on Thursday to around $3,730 an ounce, helped by a weaker dollar and new Middle East tensions.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "date": "2026-12-17"
+  },
   {
    "text": "Gold fell about 1–1.5% on Wednesday to around $3,670–3,680 an ounce, pressured by a strong dollar and expected Fed rate hikes. It's on track for its worst year since 2013, though UBS still targets $5,000 by end-2027.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
    "date": "2026-12-11"
-  },
-  {
-   "text": "Gold fell 2.3% to about $3,713 on Dec 10 after sticky inflation data raised the odds of more rate hikes, which make non-yielding gold less attractive.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "date": "2026-12-10"
   }
  ]
 }

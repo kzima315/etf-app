@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil jumped about 3.5% on Thursday, with US crude near $81, after tanker attacks in the Middle East revived supply worries. European energy stocks rose 2.3%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "date": "2026-12-17"
+  },
   {
    "text": "Oil rose about 1% on Wednesday (Brent near $84, US crude near $77), edging up from four-month lows after a 2% drop on Tuesday. A fall in US crude stockpiles helped, while forecasts of a supply surplus kept gains small.",
    "src": "Nexo",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
    "date": "2026-12-11"
-  },
-  {
-   "text": "Oil slipped 0.7% to about $81.40 on Dec 10 as the broad market sell-off weighed on risk assets.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "date": "2026-12-10"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield rose to about 4.97% on Thursday (bond prices fell) as jobless claims dropped unexpectedly and the ECB hiked rates, keeping pressure on bonds worldwide.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "date": "2026-12-17"
+  },
   {
    "text": "Treasury yields edged up on Wednesday, with the 10-year near 4.88%. Markets now see about an 81% chance of a Fed hike in January and about 53% for another in March, after the New York Fed's Williams said inflation is still much too high.",
    "src": "Nexo",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
    "date": "2026-12-11"
-  },
-  {
-   "text": "US inflation stayed at 3.7% in November, far above the Fed's 2% goal, so traders now see ~80% odds of another rate hike in January.",
-   "src": "CBS News / Vista Partners",
-   "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-   "date": "2026-12-10"
   }
  ]
 }

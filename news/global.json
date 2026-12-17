@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks had their best day in weeks on Thursday: S&P 500 about +3% to around 7,190, Nasdaq about +4%, Dow +2%, and every sector rose. Tech led the bounce, helped by a weaker dollar; the S&P 500 and Nasdaq are back in the green for 2026.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "date": "2026-12-17"
+  },
   {
    "text": "US stocks bounced on Wednesday, the first up day in nearly two weeks: S&P 500 +1.1% to 6,970, Nasdaq +1.4%, Dow +0.4%. Chipmakers led, but flat retail sales and slower business activity pushed the odds of a January Fed hike to about 83%.",
    "src": "Invezz",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
    "date": "2026-12-11"
-  },
-  {
-   "text": "Stocks had their worst day in months on Dec 10: the S&P 500 fell 2.9% and the Dow lost about 1,590 points (−3.1%); the VIX fear gauge jumped 27% to 26.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "date": "2026-12-10"
   }
  ]
 }

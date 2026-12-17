@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin rebounded about 5% on Thursday to around $45,800 as stocks rallied and the dollar weakened, after hitting multi-year lows earlier in the week.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "date": "2026-12-17"
+  },
   {
    "text": "Bitcoin dropped about 3–4% on Wednesday to around $43,500, a new multi-year low. A strong dollar and rising odds of more Fed hikes make cash and bonds more attractive than crypto; Tether's stablecoin even passed Ether in total market value.",
    "src": "Nexo",
@@ -27,12 +33,6 @@
    "src": "Wisevoter",
    "url": "https://wisevoter.com/world/2026/12/11/bitcoin-dips-recovers-december-2026",
    "date": "2026-12-11"
-  },
-  {
-   "text": "Bitcoin gave back its Fed-day bounce, falling about 5% to ~$47,400 on Dec 10 as stocks sold off.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "date": "2026-12-10"
   }
  ]
 }

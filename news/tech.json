@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-16T22:18:22Z",
+ "updated": "2026-12-17T22:18:00Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Nvidia jumped about 10–12% on Thursday, its best day in a long time, on reports that Anthropic is in talks to buy about $17 billion of its chips. A Senate hearing on chip smuggling to China was seen as easing pressure on Nvidia. Micron rose 5% before its earnings and announced a $25 billion New York plant.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "date": "2026-12-17"
+  },
   {
    "text": "Chip stocks roared back on Wednesday (chip index nearly +7%): Micron rose about 7% on an expanded Apple deal to make memory chips in the US, AMD +8%, and Nvidia closed higher. Reports that Trump told Xi the US is open to more chip exports to China also helped.",
    "src": "Invezz",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
    "date": "2026-12-11"
-  },
-  {
-   "text": "Nvidia fell sharply after its filing listed losing CEO Jensen Huang as a risk and disclosed SEC and DOJ investigations; Apple, Alphabet and Nvidia each lost over $100B in value on Dec 10.",
-   "src": "Vista Partners",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/",
-   "date": "2026-12-10"
   }
  ]
 }
