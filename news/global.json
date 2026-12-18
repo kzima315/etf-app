@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-17T22:18:00Z",
+ "updated": "2026-12-18T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks rose for a third day on Friday: S&P 500 +1.5% to 7,301, Dow +1.2%, Nasdaq +1.9%. For the week the S&P gained about 3% and the Nasdaq about 5.5%, recovering much of December's losses as fear of missing a year-end rally kicked in.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "date": "2026-12-18"
+  },
   {
    "text": "US stocks had their best day in weeks on Thursday: S&P 500 about +3% to around 7,190, Nasdaq about +4%, Dow +2%, and every sector rose. Tech led the bounce, helped by a weaker dollar; the S&P 500 and Nasdaq are back in the green for 2026.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
    "date": "2026-12-14"
-  },
-  {
-   "text": "US stocks steadied on Friday after Thursday's sell-off (S&P 500 +0.3% to about 7,066), but it was still the worst week since late November: S&P −3.2%, Dow −3%, Nasdaq −2.5%. The main worry is more Fed rate hikes next year after the Fed raised rates this week and inflation stayed sticky.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "date": "2026-12-11"
   }
  ]
 }

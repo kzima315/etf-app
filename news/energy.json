@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-17T22:18:00Z",
+ "updated": "2026-12-18T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil held near $81 a barrel on Friday and was heading for a weekly gain of about 5%, after Middle East tanker attacks revived supply worries.",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
+   "date": "2026-12-18"
+  },
   {
    "text": "Oil jumped about 3.5% on Thursday, with US crude near $81, after tanker attacks in the Middle East revived supply worries. European energy stocks rose 2.3%.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Euronews",
    "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
    "date": "2026-12-14"
-  },
-  {
-   "text": "Oil fell to four-month lows on Friday on hopes the Iran war could end: Brent dropped more than 6% to about $83 and US crude nearly 6% to $77. That hit energy stocks hard but sent airlines soaring (United +11%, American +10%).",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "date": "2026-12-11"
   }
  ]
 }

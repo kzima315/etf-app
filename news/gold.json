@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-17T22:18:00Z",
+ "updated": "2026-12-18T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold fell about 1.8% on Friday to around $3,668 an ounce, giving back Thursday's gain as rising bond yields and rate-hike expectations weighed.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "date": "2026-12-18"
+  },
   {
    "text": "Gold rose about 2.5% on Thursday to around $3,730 an ounce, helped by a weaker dollar and new Middle East tensions.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
    "date": "2026-12-14"
-  },
-  {
-   "text": "Gold was flat on Friday at about $3,743 an ounce after Thursday's drop. Higher US rates make non-yielding gold less attractive, but falling yields at the end of the week helped stop the slide.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "date": "2026-12-11"
   }
  ]
 }

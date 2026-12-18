@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-17T22:18:00Z",
+ "updated": "2026-12-18T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin slipped below $46,000 on Friday and hovered near $45,000–45,600, not joining the stock rally. It is still near multi-year lows as rate hikes keep cash and bonds more attractive.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "date": "2026-12-18"
+  },
   {
    "text": "Bitcoin rebounded about 5% on Thursday to around $45,800 as stocks rallied and the dollar weakened, after hitting multi-year lows earlier in the week.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
    "date": "2026-12-14"
-  },
-  {
-   "text": "Bitcoin briefly dropped to $45,620 on Dec 11, then recovered most of the loss, ending around $46,500. Pressure came from the Fed hike, the stock sell-off and Bill Gates warning that quantum computing could one day break Bitcoin's cryptography. It still trades below its average holder cost (~$51,400).",
-   "src": "Wisevoter",
-   "url": "https://wisevoter.com/world/2026/12/11/bitcoin-dips-recovers-december-2026",
-   "date": "2026-12-11"
   }
  ]
 }

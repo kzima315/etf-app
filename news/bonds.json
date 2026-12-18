@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-17T22:18:00Z",
+ "updated": "2026-12-18T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield stayed near 4.97–4.98% on Friday, close to its highest in weeks. Japan also raised rates to 1.5%, a 31-year high, adding to pressure on bond prices globally.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "date": "2026-12-18"
+  },
   {
    "text": "The 10-year US Treasury yield rose to about 4.97% on Thursday (bond prices fell) as jobless claims dropped unexpectedly and the ECB hiked rates, keeping pressure on bonds worldwide.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
    "date": "2026-12-14"
-  },
-  {
-   "text": "The 10-year US Treasury yield slipped to about 4.88% on Friday (bond prices up a bit). Still, markets see about a 73% chance of another Fed hike in January, which keeps pressure on bond prices.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "date": "2026-12-11"
   }
  ]
 }

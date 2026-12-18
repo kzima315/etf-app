@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-17T22:18:00Z",
+ "updated": "2026-12-18T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks rose 1.2% on Friday to 644, ending the week roughly flat (+0.1%). Energy, banks and chipmakers led (Infineon +3.6%, Shell +2.4%) as Wall Street rallied and oil headed for a weekly gain.",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
+   "date": "2026-12-18"
+  },
   {
    "text": "European stocks rose 1.2% on Thursday, ending a five-day losing streak, as chipmakers rallied (STMicro +7%, Infineon +5%). The ECB raised rates by 0.25% to 2.75%, its third hike this year, and lifted its 2027 inflation forecast to 3.1%. The Bank of England held rates in a close 5–4 vote.",
    "src": "MLQ.ai",
@@ -27,12 +33,6 @@
    "src": "Euronews",
    "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
    "date": "2026-12-14"
-  },
-  {
-   "text": "Europe's STOXX 600 fell 0.6% on Friday to 643.7, a two-week low, and lost 2% on the week. Energy shares dropped 4.3% as oil sank and banks fell 2.1%, while airlines like Lufthansa (+7.3%) rose on cheaper fuel. Markets expect the ECB to hike by 0.25% next week; the UK economy showed zero growth in October.",
-   "src": "Reuters via AOL",
-   "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html",
-   "date": "2026-12-11"
   }
  ]
 }

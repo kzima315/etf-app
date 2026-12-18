@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-17T22:18:00Z",
+ "updated": "2026-12-18T22:17:59Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Micron beat forecasts (revenue up 360% vs a year ago) but its next-quarter outlook of about $68B missed the highest hopes, and the stock fell 6% on Friday. Nvidia held up and the Nasdaq still rose 1.9%, ending the week about 5.5% higher.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "date": "2026-12-18"
+  },
   {
    "text": "Nvidia jumped about 10–12% on Thursday, its best day in a long time, on reports that Anthropic is in talks to buy about $17 billion of its chips. A Senate hearing on chip smuggling to China was seen as easing pressure on Nvidia. Micron rose 5% before its earnings and announced a $25 billion New York plant.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
    "date": "2026-12-14"
-  },
-  {
-   "text": "Tech bounced Friday (Nasdaq +1.1%) and Nvidia rose, but it is still nearly half below its October record. The week's drop came from rate-hike fears, AI data-center setbacks (Texas delayed 18 projects) and scrutiny of Nvidia.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html",
-   "date": "2026-12-11"
   }
  ]
 }
