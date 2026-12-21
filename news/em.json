@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-18T22:17:59Z",
+ "updated": "2026-12-21T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asian markets rallied on Monday after Wall Street's best three-day run since April 2025: Taiwan +2.8%, Korea's Kospi +2.7%, Japan's Nikkei +1.6% (defence stocks jumped on Japan's new security strategy), Hong Kong +1%. India's Sensex slipped 0.5%.",
+   "src": "AP via BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/world-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/",
+   "date": "2026-12-21"
+  },
   {
    "text": "Asia was mostly higher on Friday after Wall Street's tech rally: Japan's Nikkei +1.1% to above 60,000, Hong Kong +0.4%, Taiwan +0.4%, while Korea dipped 0.2%. The Bank of Japan raised rates to 1.5%, its highest in 31 years, and the yen firmed slightly.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "Malay Mail",
    "url": "https://www.malaymail.com/news/money/2026/12/15/asian-stocks-track-wall-street-losses-on-persistent-ai-worries/247231",
    "date": "2026-12-15"
-  },
-  {
-   "text": "Asia bounced on Monday after last week's sell-off: Japan's Nikkei +2.1% (helped by a stronger business-confidence survey), Korea's Kospi +1.9%, Taiwan +1.2%, Hong Kong +0.4%. AI chip stocks stopped falling after Broadcom and Nvidia rose on Friday.",
-   "src": "AP",
-   "url": "https://www.clickorlando.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
-   "date": "2026-12-14"
   }
  ]
 }

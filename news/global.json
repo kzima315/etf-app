@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-18T22:17:59Z",
+ "updated": "2026-12-21T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks rose for a fourth day on Monday, the longest winning streak since early October: S&P 500 +0.7% to 7,349, Dow +0.5%, Nasdaq +0.5%. Renewed strength in AI stocks drove the gains, and markets in Europe and Asia rose too.",
+   "src": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+   "date": "2026-12-21"
+  },
   {
    "text": "US stocks rose for a third day on Friday: S&P 500 +1.5% to 7,301, Dow +1.2%, Nasdaq +1.9%. For the week the S&P gained about 3% and the Nasdaq about 5.5%, recovering much of December's losses as fear of missing a year-end rally kicked in.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
    "date": "2026-12-15"
-  },
-  {
-   "text": "US stocks opened higher on Monday but turned lower (Dow about −0.5%, S&P 500 about −0.3%) as worries about AI spending and higher borrowing costs returned. After last week's hike, Fed officials signal more increases may be needed in 2027.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
-   "date": "2026-12-14"
   }
  ]
 }

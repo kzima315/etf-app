@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-18T22:17:59Z",
+ "updated": "2026-12-21T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield rose about 0.04 points to 5.02% on Monday, crossing 5% as stocks rallied and investors braced for more Fed hikes and new inflation data.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
+   "date": "2026-12-21"
+  },
   {
    "text": "The 10-year US Treasury yield stayed near 4.97–4.98% on Friday, close to its highest in weeks. Japan also raised rates to 1.5%, a 31-year high, adding to pressure on bond prices globally.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
    "date": "2026-12-15"
-  },
-  {
-   "text": "The 10-year US Treasury yield held near 4.86% on Monday. The Fed's projections point to at least two more hikes in 2027, and St. Louis Fed's Musalem said more will be needed, which keeps bond prices under pressure.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
-   "date": "2026-12-14"
   }
  ]
 }

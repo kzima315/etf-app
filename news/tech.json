@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-18T22:17:59Z",
+ "updated": "2026-12-21T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Alphabet rose about 3% on Monday after launching its Gemini Helium AI model, said to perform better at lower cost. Anthropic fell about 8% in its first session in the Nasdaq-100 after saying it will restrict use of its most advanced models; Nvidia was flat as a chip-export bill passed the Senate.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
+   "date": "2026-12-21"
+  },
   {
    "text": "Micron beat forecasts (revenue up 360% vs a year ago) but its next-quarter outlook of about $68B missed the highest hopes, and the stock fell 6% on Friday. Nvidia held up and the Nasdaq still rose 1.9%, ending the week about 5.5% higher.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
    "date": "2026-12-15"
-  },
-  {
-   "text": "Tech was mixed on Monday: Nvidia slipped about 1% amid scrutiny over chips reaching China, while Oracle rose about 4% ahead of its earnings, where investors want proof its AI data-center build-out is on track. Micron reports Thursday.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
-   "date": "2026-12-14"
   }
  ]
 }

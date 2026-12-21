@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-18T22:17:59Z",
+ "updated": "2026-12-21T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin fell about 3.5% on Monday to around $45,200, again missing out on the stock rally as yields above 5% draw money away from riskier assets.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
+   "date": "2026-12-21"
+  },
   {
    "text": "Bitcoin slipped below $46,000 on Friday and hovered near $45,000–45,600, not joining the stock rally. It is still near multi-year lows as rate hikes keep cash and bonds more attractive.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
    "date": "2026-12-15"
-  },
-  {
-   "text": "Bitcoin fell more than 2% on Monday to near $47,000, after briefly topping $50,000 last week. Fed rate-hike expectations and shaky tech stocks keep weighing on crypto.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
-   "date": "2026-12-14"
   }
  ]
 }

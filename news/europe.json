@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-18T22:17:59Z",
+ "updated": "2026-12-21T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European shares rose 0.5% on Monday to 647, a third straight gain, led by defence (BAE, Rolls-Royce up 3–5%) and tech, while energy gained with oil. Investors hope for a year-end 'Santa rally' but stay cautious ahead of US inflation data.",
+   "src": "Irish Times",
+   "url": "https://www.irishtimes.com/business/2026/12/21/european-shares-rise-for-third-straight-session-as-recovery-continues/",
+   "date": "2026-12-21"
+  },
   {
    "text": "European stocks rose 1.2% on Friday to 644, ending the week roughly flat (+0.1%). Energy, banks and chipmakers led (Infineon +3.6%, Shell +2.4%) as Wall Street rallied and oil headed for a weekly gain.",
    "src": "MLQ.ai",
@@ -27,12 +33,6 @@
    "src": "IUX",
    "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/",
    "date": "2026-12-15"
-  },
-  {
-   "text": "European stocks edged up on Monday from Friday's two-week low, led by banks and carmakers (BMW +2%), while Puma sank 11% on a bigger loss warning. Big week ahead: the ECB and Bank of England are both expected to raise rates by 0.25% on Thursday.",
-   "src": "Euronews",
-   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
-   "date": "2026-12-14"
   }
  ]
 }
