@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-21T22:18:06Z",
+ "updated": "2026-12-22T22:18:05Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil climbed on Tuesday: Brent rose about $1.40 to around $92 and US crude to about $83 on Middle East tensions. Energy was one of the best-performing sectors in both the US and Europe (Shell +2.4%).",
+   "src": "AP",
+   "url": "https://mynews13.com/fl/orlando/ap-top-news/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china",
+   "date": "2026-12-22"
+  },
   {
    "text": "Oil was little changed on Monday, with US crude near $80.50, holding most of last week's gains on Middle East supply worries. European energy stocks rose 1.8%.",
    "src": "AP via BNN Bloomberg",
@@ -27,12 +33,6 @@
    "src": "Nexo",
    "url": "https://nexo.com/blog/markets-today-december-16",
    "date": "2026-12-16"
-  },
-  {
-   "text": "Oil fell about 2% on Tuesday (Brent near $81, US crude near $75), back near four-month lows, and US energy stocks dropped 1.8%.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-   "date": "2026-12-15"
   }
  ]
 }

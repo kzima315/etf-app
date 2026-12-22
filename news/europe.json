@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-21T22:18:06Z",
+ "updated": "2026-12-22T22:18:05Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European shares rose 0.5% on Tuesday to 650.5, a fourth straight gain, helped by energy, carmakers and insurers. Chip-equipment makers fell on the US export curbs (ASML −3.2%), and Reckitt dropped 7.7% after cutting its sales outlook on weak China trading.",
+   "src": "MLQ.ai",
+   "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day",
+   "date": "2026-12-22"
+  },
   {
    "text": "European shares rose 0.5% on Monday to 647, a third straight gain, led by defence (BAE, Rolls-Royce up 3–5%) and tech, while energy gained with oil. Investors hope for a year-end 'Santa rally' but stay cautious ahead of US inflation data.",
    "src": "Irish Times",
@@ -27,12 +33,6 @@
    "src": "Reuters via AOL",
    "url": "https://www.aol.com/articles/european-shares-three-week-low-101858000.html",
    "date": "2026-12-16"
-  },
-  {
-   "text": "European shares fell 1.2% on Tuesday to 634.7, a near three-week low and the fourth losing day in a row. Banks led the drop (−2.6%, a six-month low) as tighter money and a slowing economy squeeze lenders; energy fell 2% with oil.",
-   "src": "IUX",
-   "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/",
-   "date": "2026-12-15"
   }
  ]
 }

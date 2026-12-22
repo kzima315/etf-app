@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-21T22:18:06Z",
+ "updated": "2026-12-22T22:18:05Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield eased back below 5% on Tuesday to about 4.98% as investors moved some money out of chip stocks into safer assets.",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
+   "date": "2026-12-22"
+  },
   {
    "text": "The 10-year US Treasury yield rose about 0.04 points to 5.02% on Monday, crossing 5% as stocks rallied and investors braced for more Fed hikes and new inflation data.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Nexo",
    "url": "https://nexo.com/blog/markets-today-december-16",
    "date": "2026-12-16"
-  },
-  {
-   "text": "The 10-year US Treasury yield eased to about 4.84% on Tuesday. Hot wholesale inflation raised bets on a January Fed hike, but the stock sell-off pushed some money into bonds.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-   "date": "2026-12-15"
   }
  ]
 }

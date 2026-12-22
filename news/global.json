@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-21T22:18:06Z",
+ "updated": "2026-12-22T22:18:05Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks fell on Tuesday, ending a four-day rally: by midday the S&P 500 was down about 0.8% and the Nasdaq about 1.5%, while the Dow held up better. The trigger was Congress approving tighter limits on selling advanced AI chips to China.",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
+   "date": "2026-12-22"
+  },
   {
    "text": "US stocks rose for a fourth day on Monday, the longest winning streak since early October: S&P 500 +0.7% to 7,349, Dow +0.5%, Nasdaq +0.5%. Renewed strength in AI stocks drove the gains, and markets in Europe and Asia rose too.",
    "src": "AP via Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Invezz",
    "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
    "date": "2026-12-16"
-  },
-  {
-   "text": "US stocks fell on Tuesday after hotter-than-expected wholesale inflation (core producer prices +4.9% vs a year ago) raised the odds of another Fed hike in January. S&P 500 −1.3% to 6,893; the Dow −1.6% is now negative for 2026.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-   "date": "2026-12-15"
   }
  ]
 }

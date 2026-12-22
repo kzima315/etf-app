@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-21T22:18:06Z",
+ "updated": "2026-12-22T22:18:05Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold slipped about 0.7% on Tuesday to around $3,610 an ounce, its lowest in weeks, as bond yields stayed near 5%.",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
+   "date": "2026-12-22"
+  },
   {
    "text": "Gold fell about 0.9% on Monday to around $3,619 an ounce as the 10-year US yield climbed above 5%, making interest-paying bonds more attractive than gold.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-16-2026-will-gold-prices-have-their-worst-year-since-2013-122231793.html",
    "date": "2026-12-16"
-  },
-  {
-   "text": "Gold rose about 1% on Tuesday to around $3,728 an ounce as stocks and bitcoin sold off and some investors looked for safety.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-   "date": "2026-12-15"
   }
  ]
 }

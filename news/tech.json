@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-21T22:18:06Z",
+ "updated": "2026-12-22T22:18:05Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Chip stocks slid on Tuesday after Congress passed the Export Controls Modernization Act, which tightens licences for advanced AI chips and targets smuggling to China. Nvidia fell about 4.5% and Marvell about 9%, on fears of lower chip sales and weaker spending on equipment.",
+   "src": "Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
+   "date": "2026-12-22"
+  },
   {
    "text": "Alphabet rose about 3% on Monday after launching its Gemini Helium AI model, said to perform better at lower cost. Anthropic fell about 8% in its first session in the Nasdaq-100 after saying it will restrict use of its most advanced models; Nvidia was flat as a chip-export bill passed the Senate.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Invezz",
    "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
    "date": "2026-12-16"
-  },
-  {
-   "text": "Nvidia fell 3.6% on Tuesday to about $119, its lowest close since May 2025 and roughly half its October peak, amid worries about chip sales to China. Oracle jumped about 10% after beating earnings forecasts, but it didn't lift the wider sector (Nasdaq −0.9%).",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-   "date": "2026-12-15"
   }
  ]
 }
