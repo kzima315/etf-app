@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-22T22:18:05Z",
+ "updated": "2026-12-23T22:18:11Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks rose 1% on Wednesday, a fifth straight gain, as oil fell and Trump's doubts about the chip-export limits eased worries for chipmakers. Imperial Brands jumped 6.7% on a raised takeover offer, and miners and banks were strong.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html",
+   "date": "2026-12-23"
+  },
   {
    "text": "European shares rose 0.5% on Tuesday to 650.5, a fourth straight gain, helped by energy, carmakers and insurers. Chip-equipment makers fell on the US export curbs (ASML −3.2%), and Reckitt dropped 7.7% after cutting its sales outlook on weak China trading.",
    "src": "MLQ.ai",
@@ -27,12 +33,6 @@
    "src": "MLQ.ai",
    "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/",
    "date": "2026-12-17"
-  },
-  {
-   "text": "European shares fell 0.9% on Wednesday to 629, a three-week low and the fifth losing day in a row. Business activity in the euro zone grew at its slowest pace in six months; luxury stocks hit four-year lows and Stellantis dropped over 9%. The ECB is expected to hike again on Thursday.",
-   "src": "Reuters via AOL",
-   "url": "https://www.aol.com/articles/european-shares-three-week-low-101858000.html",
-   "date": "2026-12-16"
   }
  ]
 }

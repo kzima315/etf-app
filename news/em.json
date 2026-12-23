@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-22T22:18:05Z",
+ "updated": "2026-12-23T22:18:11Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asia was mixed on Wednesday: Taiwan fell 3.6% (TSMC −3.7%) and Japan 1.3% on the US chip-export bill, while Hong Kong rose 2% and Korea 1%. Investors worry China could retaliate, for example with rare-earth limits.",
+   "src": "AP",
+   "url": "https://www.wsls.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/",
+   "date": "2026-12-23"
+  },
   {
    "text": "Asian chip stocks fell on Tuesday after the US approved new chip-export limits on China and Beijing warned of countermeasures: Korea's Kospi −2.2% (SK Hynix −5.2%), Taiwan −2.2%, Japan −0.7%, Shanghai −0.6%; Hong Kong was flat.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "Al Jazeera",
    "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom",
    "date": "2026-12-17"
-  },
-  {
-   "text": "Asia was mixed on Wednesday: Taiwan +2.1% and Korea's Kospi +0.6% as chip stocks steadied, while Hong Kong fell 0.7%, Japan 0.3% and India's Sensex 0.8%. Doubts about AI profits and high US inflation still weigh on the region.",
-   "src": "AP",
-   "url": "https://www.ksat.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
-   "date": "2026-12-16"
   }
  ]
 }

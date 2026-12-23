@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-22T22:18:05Z",
+ "updated": "2026-12-23T22:18:11Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil fell sharply on Wednesday (US crude −3.5% to about $81, Brent down to around $91) after Trump said he had no plans for new strikes on Iran, easing Middle East supply fears.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html",
+   "date": "2026-12-23"
+  },
   {
    "text": "Oil climbed on Tuesday: Brent rose about $1.40 to around $92 and US crude to about $83 on Middle East tensions. Energy was one of the best-performing sectors in both the US and Europe (Shell +2.4%).",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "date": "2026-12-17"
-  },
-  {
-   "text": "Oil rose about 1% on Wednesday (Brent near $84, US crude near $77), edging up from four-month lows after a 2% drop on Tuesday. A fall in US crude stockpiles helped, while forecasts of a supply surplus kept gains small.",
-   "src": "Nexo",
-   "url": "https://nexo.com/blog/markets-today-december-16",
-   "date": "2026-12-16"
   }
  ]
 }

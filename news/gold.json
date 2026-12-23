@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-22T22:18:05Z",
+ "updated": "2026-12-23T22:18:11Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold rose about 0.8% on Wednesday to around $3,636 an ounce, bouncing from multi-week lows.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "date": "2026-12-23"
+  },
   {
    "text": "Gold slipped about 0.7% on Tuesday to around $3,610 an ounce, its lowest in weeks, as bond yields stayed near 5%.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "date": "2026-12-17"
-  },
-  {
-   "text": "Gold fell about 1–1.5% on Wednesday to around $3,670–3,680 an ounce, pressured by a strong dollar and expected Fed rate hikes. It's on track for its worst year since 2013, though UBS still targets $5,000 by end-2027.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-16-2026-will-gold-prices-have-their-worst-year-since-2013-122231793.html",
-   "date": "2026-12-16"
   }
  ]
 }

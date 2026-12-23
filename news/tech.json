@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-22T22:18:05Z",
+ "updated": "2026-12-23T22:18:11Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Tech rebounded on Wednesday (Nasdaq +1.1%): Nvidia rose about 4.4% and Anthropic jumped about 11% after an 11% two-day drop. Investors are betting Trump may not sign the chip-export bill Congress passed.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "date": "2026-12-23"
+  },
   {
    "text": "Chip stocks slid on Tuesday after Congress passed the Export Controls Modernization Act, which tightens licences for advanced AI chips and targets smuggling to China. Nvidia fell about 4.5% and Marvell about 9%, on fears of lower chip sales and weaker spending on equipment.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "date": "2026-12-17"
-  },
-  {
-   "text": "Chip stocks roared back on Wednesday (chip index nearly +7%): Micron rose about 7% on an expanded Apple deal to make memory chips in the US, AMD +8%, and Nvidia closed higher. Reports that Trump told Xi the US is open to more chip exports to China also helped.",
-   "src": "Invezz",
-   "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-   "date": "2026-12-16"
   }
  ]
 }

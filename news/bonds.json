@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-22T22:18:05Z",
+ "updated": "2026-12-23T22:18:11Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield edged up to about 5.03% on Wednesday after core PCE inflation came in at 3.4%, above forecasts, keeping a January Fed hike firmly on the table.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "date": "2026-12-23"
+  },
   {
    "text": "The 10-year US Treasury yield eased back below 5% on Tuesday to about 4.98% as investors moved some money out of chip stocks into safer assets.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "date": "2026-12-17"
-  },
-  {
-   "text": "Treasury yields edged up on Wednesday, with the 10-year near 4.88%. Markets now see about an 81% chance of a Fed hike in January and about 53% for another in March, after the New York Fed's Williams said inflation is still much too high.",
-   "src": "Nexo",
-   "url": "https://nexo.com/blog/markets-today-december-16",
-   "date": "2026-12-16"
   }
  ]
 }

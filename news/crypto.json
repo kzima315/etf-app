@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-22T22:18:05Z",
+ "updated": "2026-12-23T22:18:11Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin slipped about 2% on Wednesday to around $47,000, giving back part of Tuesday's 7% jump, which came after Anthropic published research on quantum-resistant cryptography.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "date": "2026-12-23"
+  },
   {
    "text": "Bitcoin jumped about 6% on Tuesday to around $47,600–48,100, a sharp bounce from near $44,500. It's still down almost 49% this year.",
    "src": "Reuters via MarketScreener",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "date": "2026-12-17"
-  },
-  {
-   "text": "Bitcoin dropped about 3–4% on Wednesday to around $43,500, a new multi-year low. A strong dollar and rising odds of more Fed hikes make cash and bonds more attractive than crypto; Tether's stablecoin even passed Ether in total market value.",
-   "src": "Nexo",
-   "url": "https://nexo.com/blog/markets-today-december-16",
-   "date": "2026-12-16"
   }
  ]
 }
