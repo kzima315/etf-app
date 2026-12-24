@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-23T22:18:11Z",
+ "updated": "2026-12-24T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold rose about 0.8% on Thursday to around $3,647 an ounce, a second day of gains.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "date": "2026-12-24"
+  },
   {
    "text": "Gold rose about 0.8% on Wednesday to around $3,636 an ounce, bouncing from multi-week lows.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
    "date": "2026-12-18"
-  },
-  {
-   "text": "Gold rose about 2.5% on Thursday to around $3,730 an ounce, helped by a weaker dollar and new Middle East tensions.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "date": "2026-12-17"
   }
  ]
 }

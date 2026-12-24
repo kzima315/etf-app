@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-23T22:18:11Z",
+ "updated": "2026-12-24T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil kept falling on Thursday (Brent −0.6% to about $88, US crude about $81) after Trump said he has no immediate plan for new military action against Iran. Prices are still well above the roughly $72 level seen before the Iran war began.",
+   "src": "AP",
+   "url": "https://www.wsls.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+   "date": "2026-12-24"
+  },
   {
    "text": "Oil fell sharply on Wednesday (US crude −3.5% to about $81, Brent down to around $91) after Trump said he had no plans for new strikes on Iran, easing Middle East supply fears.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "MLQ.ai",
    "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
    "date": "2026-12-18"
-  },
-  {
-   "text": "Oil jumped about 3.5% on Thursday, with US crude near $81, after tanker attacks in the Middle East revived supply worries. European energy stocks rose 2.3%.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "date": "2026-12-17"
   }
  ]
 }

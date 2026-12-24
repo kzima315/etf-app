@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-23T22:18:11Z",
+ "updated": "2026-12-24T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asian shares rose on Thursday after the US and China extended their trade truce to July 10: Taiwan +1.9% (TSMC +2.7%), Korea +0.6%, Japan +0.5%, Hong Kong +0.2%. China still threatens rare-earth limits if the US chip-export curbs become law.",
+   "src": "AP",
+   "url": "https://www.wsls.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+   "date": "2026-12-24"
+  },
   {
    "text": "Asia was mixed on Wednesday: Taiwan fell 3.6% (TSMC −3.7%) and Japan 1.3% on the US chip-export bill, while Hong Kong rose 2% and Korea 1%. Investors worry China could retaliate, for example with rare-earth limits.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "AP",
    "url": "https://www.ksat.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
    "date": "2026-12-18"
-  },
-  {
-   "text": "Asia rallied on Thursday as faith in AI returned: Taiwan +3.8%, Japan's Nikkei +3%, Korea's Kospi +2.3%. Chip stocks led (SoftBank +11%, SK Hynix +4%) after Wall Street's rebound and the Apple–Micron deal; Hong Kong lagged.",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom",
-   "date": "2026-12-17"
   }
  ]
 }

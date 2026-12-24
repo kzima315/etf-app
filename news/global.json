@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-23T22:18:11Z",
+ "updated": "2026-12-24T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks kept climbing in Thursday's shortened Christmas Eve session: S&P 500 +0.7% to 7,433, Dow +0.9% to 50,539, Nasdaq +0.6%. The US and China extended their trade truce by six months to July, easing worries about tariffs. Markets are closed on Dec 25.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "date": "2026-12-24"
+  },
   {
    "text": "US stocks rose on Wednesday (S&P 500 +0.8% to 7,378, Dow +0.7% to just above 50,100). Tech bounced as Trump signaled resistance to signing the new chip-export bill. Core inflation (PCE) came in at 3.4%, the highest since 2023, keeping a January Fed hike likely (about 83%).",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
    "date": "2026-12-18"
-  },
-  {
-   "text": "US stocks had their best day in weeks on Thursday: S&P 500 about +3% to around 7,190, Nasdaq about +4%, Dow +2%, and every sector rose. Tech led the bounce, helped by a weaker dollar; the S&P 500 and Nasdaq are back in the green for 2026.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "date": "2026-12-17"
   }
  ]
 }

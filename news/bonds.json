@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-23T22:18:11Z",
+ "updated": "2026-12-24T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield stayed around 5.03% in the holiday-shortened session, near its highest in weeks as markets expect another Fed hike in January.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
+   "date": "2026-12-24"
+  },
   {
    "text": "The 10-year US Treasury yield edged up to about 5.03% on Wednesday after core PCE inflation came in at 3.4%, above forecasts, keeping a January Fed hike firmly on the table.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
    "date": "2026-12-18"
-  },
-  {
-   "text": "The 10-year US Treasury yield rose to about 4.97% on Thursday (bond prices fell) as jobless claims dropped unexpectedly and the ECB hiked rates, keeping pressure on bonds worldwide.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "date": "2026-12-17"
   }
  ]
 }

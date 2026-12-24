@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-23T22:18:11Z",
+ "updated": "2026-12-24T22:18:09Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks rose about 0.3% in thin Christmas Eve trading, heading for a sixth straight gain, helped by the US–China truce extension and lower oil. Many exchanges, including Germany's, were closed.",
+   "src": "Oninvest",
+   "url": "https://en.oninvest.com/article/european-stocks-rose-on-christmas-eve-following-the-extension-of-the-u-s-china-truce",
+   "date": "2026-12-24"
+  },
   {
    "text": "European stocks rose 1% on Wednesday, a fifth straight gain, as oil fell and Trump's doubts about the chip-export limits eased worries for chipmakers. Imperial Brands jumped 6.7% on a raised takeover offer, and miners and banks were strong.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "MLQ.ai",
    "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
    "date": "2026-12-18"
-  },
-  {
-   "text": "European stocks rose 1.2% on Thursday, ending a five-day losing streak, as chipmakers rallied (STMicro +7%, Infineon +5%). The ECB raised rates by 0.25% to 2.75%, its third hike this year, and lifted its 2027 inflation forecast to 3.1%. The Bank of England held rates in a close 5–4 vote.",
-   "src": "MLQ.ai",
-   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/",
-   "date": "2026-12-17"
   }
  ]
 }
