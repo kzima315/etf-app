@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-24T22:18:09Z",
+ "updated": "2026-12-25T22:17:55Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Trump said he will sign the bill tightening limits on China's access to advanced chips and chipmaking tools, and Beijing protested strongly. That's a risk for chipmakers when US markets reopen on Monday (they were closed for Christmas).",
+   "src": "AP",
+   "url": "https://www.click2houston.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+   "date": "2026-12-25"
+  },
   {
    "text": "Big tech edged up on Christmas Eve (Microsoft and Alphabet about +1%, Nvidia +0.7%) as the US–China trade truce extension calmed nerves. The risk is still the chip-export bill waiting for Trump's signature, which China says it would answer with retaliation.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
    "date": "2026-12-21"
-  },
-  {
-   "text": "Micron beat forecasts (revenue up 360% vs a year ago) but its next-quarter outlook of about $68B missed the highest hopes, and the stock fell 6% on Friday. Nvidia held up and the Nasdaq still rose 1.9%, ending the week about 5.5% higher.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "date": "2026-12-18"
   }
  ]
 }

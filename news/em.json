@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-24T22:18:09Z",
+ "updated": "2026-12-25T22:17:55Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "In thin Christmas trading, Japan's Nikkei fell 0.6% and Shanghai 0.8%, while most other Asian markets were closed. Trump's plan to sign the chip-curb bill offset the good news of the US–China trade truce extension, and China may retaliate with rare-earth limits.",
+   "src": "AP",
+   "url": "https://www.click2houston.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+   "date": "2026-12-25"
+  },
   {
    "text": "Asian shares rose on Thursday after the US and China extended their trade truce to July 10: Taiwan +1.9% (TSMC +2.7%), Korea +0.6%, Japan +0.5%, Hong Kong +0.2%. China still threatens rare-earth limits if the US chip-export curbs become law.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "AP via BNN Bloomberg",
    "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/world-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/",
    "date": "2026-12-21"
-  },
-  {
-   "text": "Asia was mostly higher on Friday after Wall Street's tech rally: Japan's Nikkei +1.1% to above 60,000, Hong Kong +0.4%, Taiwan +0.4%, while Korea dipped 0.2%. The Bank of Japan raised rates to 1.5%, its highest in 31 years, and the yen firmed slightly.",
-   "src": "AP",
-   "url": "https://www.ksat.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
-   "date": "2026-12-18"
   }
  ]
 }

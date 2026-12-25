@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-24T22:18:09Z",
+ "updated": "2026-12-25T22:17:55Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin climbed back above $50,000 on Christmas Day (about +4.5% in 24 hours, +14% in a week). Traders betting on a fall were forced out (about $343 million of short bets wiped out), and US bitcoin ETFs took in $282 million on Dec 24, the most since Dec 8. Sentiment is still in 'extreme fear'.",
+   "src": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/",
+   "date": "2026-12-25"
+  },
   {
    "text": "Bitcoin rose about 3% on Christmas Eve to around $48,500 as risk appetite improved after the US–China trade truce extension.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
    "date": "2026-12-21"
-  },
-  {
-   "text": "Bitcoin slipped below $46,000 on Friday and hovered near $45,000–45,600, not joining the stock rally. It is still near multi-year lows as rate hikes keep cash and bonds more attractive.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "date": "2026-12-18"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-24T22:18:09Z",
+ "updated": "2026-12-25T22:17:55Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil eased on Christmas Eve, with Brent at about $88 (down from nearly $94 two days earlier) and US crude at about $80, as fears of new strikes on Iran faded. Oil markets were closed on Dec 25.",
+   "src": "AP",
+   "url": "https://www.click2houston.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+   "date": "2026-12-25"
+  },
   {
    "text": "Oil kept falling on Thursday (Brent −0.6% to about $88, US crude about $81) after Trump said he has no immediate plan for new military action against Iran. Prices are still well above the roughly $72 level seen before the Iran war began.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "AP via BNN Bloomberg",
    "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/world-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/",
    "date": "2026-12-21"
-  },
-  {
-   "text": "Oil held near $81 a barrel on Friday and was heading for a weekly gain of about 5%, after Middle East tanker attacks revived supply worries.",
-   "src": "MLQ.ai",
-   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
-   "date": "2026-12-18"
   }
  ]
 }
