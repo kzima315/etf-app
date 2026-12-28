@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-25T22:17:55Z",
+ "updated": "2026-12-28T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil was steady on Monday, with Brent near $88 and US crude near $80–81. Prices remain well above the roughly $72 level seen before the Iran war began in February.",
+   "src": "AP",
+   "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
+   "date": "2026-12-28"
+  },
   {
    "text": "Oil eased on Christmas Eve, with Brent at about $88 (down from nearly $94 two days earlier) and US crude at about $80, as fears of new strikes on Iran faded. Oil markets were closed on Dec 25.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "AP",
    "url": "https://mynews13.com/fl/orlando/ap-top-news/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china",
    "date": "2026-12-22"
-  },
-  {
-   "text": "Oil was little changed on Monday, with US crude near $80.50, holding most of last week's gains on Middle East supply worries. European energy stocks rose 1.8%.",
-   "src": "AP via BNN Bloomberg",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/world-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/",
-   "date": "2026-12-21"
   }
  ]
 }

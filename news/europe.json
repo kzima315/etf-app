@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-25T22:17:55Z",
+ "updated": "2026-12-28T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks rose 0.4% on Monday in thin post-Christmas trading, extending their winning streak to multi-week highs. Defence (Rheinmetall +3.7%) and banks led, while carmakers fell; the UK market was closed.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html",
+   "date": "2026-12-28"
+  },
   {
    "text": "European stocks rose about 0.3% in thin Christmas Eve trading, heading for a sixth straight gain, helped by the US–China truce extension and lower oil. Many exchanges, including Germany's, were closed.",
    "src": "Oninvest",
@@ -27,12 +33,6 @@
    "src": "Irish Times",
    "url": "https://www.irishtimes.com/business/2026/12/21/european-shares-rise-for-third-straight-session-as-recovery-continues/",
    "date": "2026-12-21"
-  },
-  {
-   "text": "European stocks rose 1.2% on Friday to 644, ending the week roughly flat (+0.1%). Energy, banks and chipmakers led (Infineon +3.6%, Shell +2.4%) as Wall Street rallied and oil headed for a weekly gain.",
-   "src": "MLQ.ai",
-   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
-   "date": "2026-12-18"
   }
  ]
 }

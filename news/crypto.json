@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-25T22:17:55Z",
+ "updated": "2026-12-28T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin slipped about 2% on Monday to around $48,700, giving back part of its Christmas jump above $50,000.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "date": "2026-12-28"
+  },
   {
    "text": "Bitcoin climbed back above $50,000 on Christmas Day (about +4.5% in 24 hours, +14% in a week). Traders betting on a fall were forced out (about $343 million of short bets wiped out), and US bitcoin ETFs took in $282 million on Dec 24, the most since Dec 8. Sentiment is still in 'extreme fear'.",
    "src": "The Crypto Times",
@@ -27,12 +33,6 @@
    "src": "Reuters via MarketScreener",
    "url": "https://www.marketscreener.com/news/bitcoin-rises-6-to-47-580-ce7959dad88ff72c",
    "date": "2026-12-22"
-  },
-  {
-   "text": "Bitcoin fell about 3.5% on Monday to around $45,200, again missing out on the stock rally as yields above 5% draw money away from riskier assets.",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
-   "date": "2026-12-21"
   }
  ]
 }

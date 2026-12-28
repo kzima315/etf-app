@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-25T22:17:55Z",
+ "updated": "2026-12-28T22:18:06Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold fell about 1% on Monday to around $3,608 an ounce as US bond yields edged up to about 5.04%.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "date": "2026-12-28"
+  },
   {
    "text": "Gold rose about 0.8% on Thursday to around $3,647 an ounce, a second day of gains.",
    "src": "Motley Fool",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
    "date": "2026-12-21"
-  },
-  {
-   "text": "Gold fell about 1.8% on Friday to around $3,668 an ounce, giving back Thursday's gain as rising bond yields and rate-hike expectations weighed.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "date": "2026-12-18"
   }
  ]
 }
