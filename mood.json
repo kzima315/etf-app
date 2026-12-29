@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-25T22:07:07Z",
- "date": "2026-12-24",
- "score": 68,
+ "updated": "2026-12-29T01:16:15Z",
+ "date": "2026-12-28",
+ "score": 66,
  "label": "Greed",
  "emoji": "😏",
  "hist": {
   "prev": {
-   "date": "2026-12-23",
-   "score": 59
+   "date": "2026-12-24",
+   "score": 68
   },
   "week": {
-   "date": "2026-12-17",
-   "score": 34
+   "date": "2026-12-18",
+   "score": 52
   },
   "month": {
-   "date": "2026-11-24",
-   "score": 22
+   "date": "2026-11-25",
+   "score": 24
   },
   "quarter": {
-   "date": "2026-09-25",
-   "score": 67
+   "date": "2026-09-28",
+   "score": 60
   }
  },
  "signals": [
   {
    "k": "momentum",
    "name": "Market momentum",
-   "score": 41,
-   "value": "-1.5%",
+   "score": 40,
+   "value": "-1.7%",
    "text": "S&P 500 compared with its average of the last 6 months. Well above it means people are buying with confidence.",
    "label": "Fear",
    "emoji": "😬"
@@ -35,8 +35,8 @@
   {
    "k": "volatility",
    "name": "Volatility (VIX)",
-   "score": 100,
-   "value": "14.8",
+   "score": 96,
+   "value": "15.4",
    "text": "The market's 'fear gauge'. When it jumps above its usual level, investors are nervous.",
    "label": "Extreme greed",
    "emoji": "🤑"
@@ -53,17 +53,17 @@
   {
    "k": "havens",
    "name": "Safe havens",
-   "score": 85,
-   "value": "+4.3 pts",
+   "score": 71,
+   "value": "+2.5 pts",
    "text": "Stocks vs bonds and gold over the last 20 days. When bonds and gold win, money is hiding from risk.",
-   "label": "Extreme greed",
-   "emoji": "🤑"
+   "label": "Greed",
+   "emoji": "😏"
   },
   {
    "k": "rsi",
    "name": "Overbought / oversold",
-   "score": 65,
-   "value": "RSI 56",
+   "score": 73,
+   "value": "RSI 59",
    "text": "How fast the S&P 500 moved in the last 2 weeks. Too fast up looks greedy, too fast down looks fearful.",
    "label": "Greed",
    "emoji": "😏"
