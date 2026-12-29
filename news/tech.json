@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-28T22:18:06Z",
+ "updated": "2026-12-29T22:18:13Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Big Tech led the market lower on Tuesday (Nasdaq −0.6%), with richly valued tech stocks the heaviest drag. Investors are wary as the new US chip-export restrictions on China are due to take effect on Friday.",
+   "src": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+   "date": "2026-12-29"
+  },
   {
    "text": "Chip stocks fell on Monday, then partly recovered: Trump said he won't sign the AI chip-export bill, but it is set to become law anyway without his signature. Nvidia dropped about 2% early, and memory makers like Micron fell; rare-earth miners rose on expected Chinese retaliation.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
    "date": "2026-12-23"
-  },
-  {
-   "text": "Chip stocks slid on Tuesday after Congress passed the Export Controls Modernization Act, which tightens licences for advanced AI chips and targets smuggling to China. Nvidia fell about 4.5% and Marvell about 9%, on fears of lower chip sales and weaker spending on equipment.",
-   "src": "Motley Fool",
-   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
-   "date": "2026-12-22"
   }
  ]
 }

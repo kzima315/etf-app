@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-28T22:18:06Z",
+ "updated": "2026-12-29T22:18:13Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks slipped for a second day on Tuesday (S&P 500 −0.3% to 7,393, Dow −0.1%) as Big Tech pulled back again, offsetting gains elsewhere. Treasury yields rose and oil fell in thin year-end trading; Fed meeting minutes are due Wednesday.",
+   "src": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+   "date": "2026-12-29"
+  },
   {
    "text": "US stocks dipped slightly on Monday (S&P 500 −0.2% to 7,419, Dow −0.1%, Nasdaq −0.4%) after the US struck military targets in Havana, Cuba, and chip stocks slipped again. Airlines fell after US carriers were barred from Cuban airspace.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
    "date": "2026-12-22"
-  },
-  {
-   "text": "US stocks rose for a fourth day on Monday, the longest winning streak since early October: S&P 500 +0.7% to 7,349, Dow +0.5%, Nasdaq +0.5%. Renewed strength in AI stocks drove the gains, and markets in Europe and Asia rose too.",
-   "src": "AP via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
-   "date": "2026-12-21"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-28T22:18:06Z",
+ "updated": "2026-12-29T22:18:13Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Treasury yields rose again on Tuesday, keeping the 10-year above 5%, as markets await the Fed's December meeting minutes on Wednesday for clues on more rate hikes.",
+   "src": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+   "date": "2026-12-29"
+  },
   {
    "text": "The 10-year US Treasury yield edged up to about 5.04% on Monday as markets kept expecting more Fed tightening in the coming months.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
    "date": "2026-12-22"
-  },
-  {
-   "text": "The 10-year US Treasury yield rose about 0.04 points to 5.02% on Monday, crossing 5% as stocks rallied and investors braced for more Fed hikes and new inflation data.",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/",
-   "date": "2026-12-21"
   }
  ]
 }

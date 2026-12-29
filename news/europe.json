@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-28T22:18:06Z",
+ "updated": "2026-12-29T22:18:13Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks edged up again on Tuesday (STOXX 600 about 663, a seventh straight gain), now within about half a percent of November's record and up over 11% this year. Energy and tech led, while airlines slipped after EU regulators advised avoiding Cuban airspace.",
+   "src": "Invezz",
+   "url": "https://invezz.com/news/2026/12/29/stoxx-600-nears-record-high-as-energy-and-tech-stocks-lead-europes-rally/",
+   "date": "2026-12-29"
+  },
   {
    "text": "European stocks rose 0.4% on Monday in thin post-Christmas trading, extending their winning streak to multi-week highs. Defence (Rheinmetall +3.7%) and banks led, while carmakers fell; the UK market was closed.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "MLQ.ai",
    "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day",
    "date": "2026-12-22"
-  },
-  {
-   "text": "European shares rose 0.5% on Monday to 647, a third straight gain, led by defence (BAE, Rolls-Royce up 3–5%) and tech, while energy gained with oil. Investors hope for a year-end 'Santa rally' but stay cautious ahead of US inflation data.",
-   "src": "Irish Times",
-   "url": "https://www.irishtimes.com/business/2026/12/21/european-shares-rise-for-third-straight-session-as-recovery-continues/",
-   "date": "2026-12-21"
   }
  ]
 }

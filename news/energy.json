@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-28T22:18:06Z",
+ "updated": "2026-12-29T22:18:13Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil slipped on Tuesday in thin trading (Brent near $90, US crude near $80) after rising early on new shipping alerts near the Strait of Hormuz. Brent is up about 50% in 2026 due to Middle East supply disruptions.",
+   "src": "Profile News",
+   "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/",
+   "date": "2026-12-29"
+  },
   {
    "text": "Oil was steady on Monday, with Brent near $88 and US crude near $80–81. Prices remain well above the roughly $72 level seen before the Iran war began in February.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html",
    "date": "2026-12-23"
-  },
-  {
-   "text": "Oil climbed on Tuesday: Brent rose about $1.40 to around $92 and US crude to about $83 on Middle East tensions. Energy was one of the best-performing sectors in both the US and Europe (Shell +2.4%).",
-   "src": "AP",
-   "url": "https://mynews13.com/fl/orlando/ap-top-news/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china",
-   "date": "2026-12-22"
   }
  ]
 }
