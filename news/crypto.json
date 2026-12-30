@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-29T22:18:13Z",
+ "updated": "2026-12-30T22:18:03Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin edged up about 0.6% on Wednesday to around $48,200, holding steady as stocks fell after the Fed minutes.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "date": "2026-12-30"
+  },
   {
    "text": "Bitcoin was flat on Tuesday at about $48,200. It is down about 19% over the past month and about 45% over the year.",
    "src": "Fortune",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
    "date": "2026-12-24"
-  },
-  {
-   "text": "Bitcoin slipped about 2% on Wednesday to around $47,000, giving back part of Tuesday's 7% jump, which came after Anthropic published research on quantum-resistant cryptography.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "date": "2026-12-23"
   }
  ]
 }

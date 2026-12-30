@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-29T22:18:13Z",
+ "updated": "2026-12-30T22:18:03Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil fell about 2% on Wednesday, with Brent near $85 and US crude near $78, extending its year-end slide in thin trading.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "date": "2026-12-30"
+  },
   {
    "text": "Oil slipped on Tuesday in thin trading (Brent near $90, US crude near $80) after rising early on new shipping alerts near the Strait of Hormuz. Brent is up about 50% in 2026 due to Middle East supply disruptions.",
    "src": "Profile News",
@@ -27,12 +33,6 @@
    "src": "AP",
    "url": "https://www.wsls.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
    "date": "2026-12-24"
-  },
-  {
-   "text": "Oil fell sharply on Wednesday (US crude −3.5% to about $81, Brent down to around $91) after Trump said he had no plans for new strikes on Iran, easing Middle East supply fears.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html",
-   "date": "2026-12-23"
   }
  ]
 }

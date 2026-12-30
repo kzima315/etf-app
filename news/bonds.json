@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-29T22:18:13Z",
+ "updated": "2026-12-30T22:18:03Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield held around 5.06% on Wednesday. Fed minutes showed almost all officials see more hikes as likely, but yields barely moved since markets already expected that.",
+   "src": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "date": "2026-12-30"
+  },
   {
    "text": "Treasury yields rose again on Tuesday, keeping the 10-year above 5%, as markets await the Fed's December meeting minutes on Wednesday for clues on more rate hikes.",
    "src": "AP via Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
    "date": "2026-12-23"
-  },
-  {
-   "text": "The 10-year US Treasury yield eased back below 5% on Tuesday to about 4.98% as investors moved some money out of chip stocks into safer assets.",
-   "src": "Motley Fool",
-   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street",
-   "date": "2026-12-22"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-29T22:18:13Z",
+ "updated": "2026-12-30T22:18:03Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks rose 0.2% on Wednesday to 663, a ninth straight gain, near record highs and on track for their best month since April. Travel stocks rose as oil fell; Europe is set to beat the S&P 500 in 2026.",
+   "src": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/european-shares-set-best-month-081811000.html",
+   "date": "2026-12-30"
+  },
   {
    "text": "European stocks edged up again on Tuesday (STOXX 600 about 663, a seventh straight gain), now within about half a percent of November's record and up over 11% this year. Energy and tech led, while airlines slipped after EU regulators advised avoiding Cuban airspace.",
    "src": "Invezz",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html",
    "date": "2026-12-23"
-  },
-  {
-   "text": "European shares rose 0.5% on Tuesday to 650.5, a fourth straight gain, helped by energy, carmakers and insurers. Chip-equipment makers fell on the US export curbs (ASML −3.2%), and Reckitt dropped 7.7% after cutting its sales outlook on weak China trading.",
-   "src": "MLQ.ai",
-   "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day",
-   "date": "2026-12-22"
   }
  ]
 }
