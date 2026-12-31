@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-30T22:55:55Z",
- "date": "2026-12-30",
- "score": 55,
- "label": "Neutral",
- "emoji": "😐",
+ "updated": "2026-12-31T22:49:03Z",
+ "date": "2026-12-31",
+ "score": 57,
+ "label": "Greed",
+ "emoji": "😏",
  "hist": {
   "prev": {
-   "date": "2026-12-29",
-   "score": 65
+   "date": "2026-12-30",
+   "score": 55
   },
   "week": {
-   "date": "2026-12-22",
-   "score": 53
+   "date": "2026-12-23",
+   "score": 59
   },
   "month": {
-   "date": "2026-11-30",
-   "score": 37
+   "date": "2026-12-01",
+   "score": 50
   },
   "quarter": {
-   "date": "2026-09-30",
-   "score": 57
+   "date": "2026-10-01",
+   "score": 55
   }
  },
  "signals": [
   {
    "k": "momentum",
    "name": "Market momentum",
-   "score": 32,
-   "value": "-2.8%",
+   "score": 27,
+   "value": "-3.7%",
    "text": "S&P 500 compared with its average of the last 6 months. Well above it means people are buying with confidence.",
    "label": "Fear",
    "emoji": "😬"
@@ -35,8 +35,8 @@
   {
    "k": "volatility",
    "name": "Volatility (VIX)",
-   "score": 85,
-   "value": "16.8",
+   "score": 78,
+   "value": "17.7",
    "text": "The market's 'fear gauge'. When it jumps above its usual level, investors are nervous.",
    "label": "Extreme greed",
    "emoji": "🤑"
@@ -62,11 +62,11 @@
   {
    "k": "rsi",
    "name": "Overbought / oversold",
-   "score": 58,
-   "value": "RSI 53",
+   "score": 79,
+   "value": "RSI 61",
    "text": "How fast the S&P 500 moved in the last 2 weeks. Too fast up looks greedy, too fast down looks fearful.",
-   "label": "Greed",
-   "emoji": "😏"
+   "label": "Extreme greed",
+   "emoji": "🤑"
   }
  ]
 }
