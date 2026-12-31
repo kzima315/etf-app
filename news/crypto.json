@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin briefly hit $51,577 on Dec 31 before settling around $49,100 (+0.8%), helped by progress on a quantum-resistant upgrade. Still, crypto is ending its worst year since 2022, hurt by Fed hikes and a strong dollar.",
+   "src": "Invezz",
+   "url": "https://invezz.com/ng/news/2026/12/31/evening-digest-gold-faces-worst-annual-loss-since-2013-bitcoin-pares-early-gains/",
+   "date": "2026-12-31"
+  },
   {
    "text": "Bitcoin edged up about 0.6% on Wednesday to around $48,200, holding steady as stocks fell after the Fed minutes.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "The Crypto Times",
    "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/",
    "date": "2026-12-25"
-  },
-  {
-   "text": "Bitcoin rose about 3% on Christmas Eve to around $48,500 as risk appetite improved after the US–China trade truce extension.",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
-   "date": "2026-12-24"
   }
  ]
 }

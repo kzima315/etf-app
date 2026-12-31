@@ -1,9 +1,15 @@
 {
  "theme": "tech",
  "title": "Tech stocks",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Tech led the year-end drop on Dec 31 (Nasdaq −1%, Nvidia −1.3%, Microsoft −1.1%). Tech stocks were among 2026's biggest losers as doubts grew over whether heavy AI spending will pay off.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+   "date": "2026-12-31"
+  },
   {
    "text": "Tech slipped again on Wednesday (Nasdaq −0.8%), with Nvidia and Meta down about 2%, as the Fed minutes pointed to more rate hikes. Cybersecurity stocks like CrowdStrike rose on worries about AI-driven cyberattacks.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "AP",
    "url": "https://www.click2houston.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
    "date": "2026-12-25"
-  },
-  {
-   "text": "Big tech edged up on Christmas Eve (Microsoft and Alphabet about +1%, Nvidia +0.7%) as the US–China trade truce extension calmed nerves. The risk is still the chip-export bill waiting for Trump's signature, which China says it would answer with retaliation.",
-   "src": "Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
-   "date": "2026-12-24"
   }
  ]
 }

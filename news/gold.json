@@ -1,9 +1,15 @@
 {
  "theme": "gold",
  "title": "Gold and metals",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Gold rose about 1.5% on Dec 31 to around $3,580 an ounce, but ended 2026 down about 17%, its worst year since 2013 and about 36% below January's record. Two Fed rate hikes, more expected in 2027, and a strong dollar weighed on it.",
+   "src": "Invezz",
+   "url": "https://invezz.com/ng/news/2026/12/31/evening-digest-gold-faces-worst-annual-loss-since-2013-bitcoin-pares-early-gains/",
+   "date": "2026-12-31"
+  },
   {
    "text": "Gold slipped on Wednesday (the main gold ETF −0.6%) after Fed minutes signaled more rate hikes, which make gold, paying no interest, less attractive.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
    "date": "2026-12-24"
-  },
-  {
-   "text": "Gold rose about 0.8% on Wednesday to around $3,636 an ounce, bouncing from multi-week lows.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "date": "2026-12-23"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "em",
  "title": "Emerging markets",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Asia ended 2026 unevenly: Taiwan finished the year up 34%, Korea and Japan about +20% each (well below mid-year peaks), while Hong Kong lost over 11% and Shanghai 9%. Most markets slipped on the last day, following Wall Street.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+   "date": "2026-12-31"
+  },
   {
    "text": "Asia was mixed on Wednesday: Korea's Kospi fell 1.6% (SK Hynix −3.8%, Samsung −3%) ahead of US chip curbs on China taking effect Friday, while Hong Kong rose 1.1% and Japan 0.4%.",
    "src": "AP",
@@ -27,12 +33,6 @@
    "src": "AP",
    "url": "https://www.click2houston.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
    "date": "2026-12-25"
-  },
-  {
-   "text": "Asian shares rose on Thursday after the US and China extended their trade truce to July 10: Taiwan +1.9% (TSMC +2.7%), Korea +0.6%, Japan +0.5%, Hong Kong +0.2%. China still threatens rare-earth limits if the US chip-export curbs become law.",
-   "src": "AP",
-   "url": "https://www.wsls.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
-   "date": "2026-12-24"
   }
  ]
 }

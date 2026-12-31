@@ -1,9 +1,15 @@
 {
  "theme": "europe",
  "title": "European stocks",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "European stocks dipped about 0.2% on New Year's Eve but ended 2026 up about 12%, a fourth straight yearly gain and ahead of the S&P 500. Europe's heavier mix of banks, industrials, energy and defensive stocks helped as US tech fell; Italy (+15%) led and France (+3%) lagged.",
+   "src": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-ease-eve-cap-085212831.html",
+   "date": "2026-12-31"
+  },
   {
    "text": "European stocks rose 0.2% on Wednesday to 663, a ninth straight gain, near record highs and on track for their best month since April. Travel stocks rose as oil fell; Europe is set to beat the S&P 500 in 2026.",
    "src": "Reuters via AOL",
@@ -27,12 +33,6 @@
    "src": "Oninvest",
    "url": "https://en.oninvest.com/article/european-stocks-rose-on-christmas-eve-following-the-extension-of-the-u-s-china-truce",
    "date": "2026-12-24"
-  },
-  {
-   "text": "European stocks rose 1% on Wednesday, a fifth straight gain, as oil fell and Trump's doubts about the chip-export limits eased worries for chipmakers. Imperial Brands jumped 6.7% on a raised takeover offer, and miners and banks were strong.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html",
-   "date": "2026-12-23"
   }
  ]
 }

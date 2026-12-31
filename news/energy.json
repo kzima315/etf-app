@@ -1,9 +1,15 @@
 {
  "theme": "energy",
  "title": "Energy",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Oil jumped about 5–6% on Dec 31 (Brent near $89, US crude near $81) on reports Trump is weighing new strikes on Iran and attacks on Saudi sites. Brent ends 2026 up about 46%, its biggest yearly gain since 2021, driven by the Iran war.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+   "date": "2026-12-31"
+  },
   {
    "text": "Oil fell about 2% on Wednesday, with Brent near $85 and US crude near $78, extending its year-end slide in thin trading.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "AP",
    "url": "https://www.click2houston.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
    "date": "2026-12-25"
-  },
-  {
-   "text": "Oil kept falling on Thursday (Brent −0.6% to about $88, US crude about $81) after Trump said he has no immediate plan for new military action against Iran. Prices are still well above the roughly $72 level seen before the Iran war began.",
-   "src": "AP",
-   "url": "https://www.wsls.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
-   "date": "2026-12-24"
   }
  ]
 }

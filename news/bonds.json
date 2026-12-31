@@ -1,9 +1,15 @@
 {
  "theme": "bonds",
  "title": "Bonds",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "The 10-year US Treasury yield edged down to about 5.06% on the last day of 2026. The Fed raised rates twice this year to 4–4.25%, and its minutes point to more hikes in 2027, which kept bond yields high.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+   "date": "2026-12-31"
+  },
   {
    "text": "The 10-year US Treasury yield held around 5.06% on Wednesday. Fed minutes showed almost all officials see more hikes as likely, but yields barely moved since markets already expected that.",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
    "date": "2026-12-24"
-  },
-  {
-   "text": "The 10-year US Treasury yield edged up to about 5.03% on Wednesday after core PCE inflation came in at 3.4%, above forecasts, keeping a January Fed hike firmly on the table.",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "date": "2026-12-23"
   }
  ]
 }

@@ -1,9 +1,15 @@
 {
  "theme": "global",
  "title": "Global stocks",
- "updated": "2026-12-30T22:18:03Z",
+ "updated": "2026-12-31T22:18:08Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "US stocks fell about 0.9% on the last day of 2026 (S&P 500 to about 7,267) as oil jumped on fears of new US strikes on Iran and Trump announced a 15% tariff on copper imports. The S&P 500 still ended the year with a gain, but it was the weakest year for the major indexes since 2022.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+   "date": "2026-12-31"
+  },
   {
    "text": "US stocks fell on Wednesday (S&P 500 −0.8% to 7,331, Dow −1% back below 50,000) after Fed minutes showed almost all officials expect more rate hikes, with two to three projected for 2027. Small companies fell hardest (Russell 2000 −1.6%).",
    "src": "Yahoo Finance",
@@ -27,12 +33,6 @@
    "src": "Motley Fool",
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
    "date": "2026-12-24"
-  },
-  {
-   "text": "US stocks rose on Wednesday (S&P 500 +0.8% to 7,378, Dow +0.7% to just above 50,100). Tech bounced as Trump signaled resistance to signing the new chip-export bill. Core inflation (PCE) came in at 3.4%, the highest since 2023, keeping a January Fed hike likely (about 83%).",
-   "src": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "date": "2026-12-23"
   }
  ]
 }
