@@ -1,9 +1,15 @@
 {
  "theme": "crypto",
  "title": "Crypto",
- "updated": "2026-12-31T22:18:08Z",
+ "updated": "2027-01-01T22:18:02Z",
  "by": "Claude",
  "items": [
+  {
+   "text": "Bitcoin started 2027 lower, slipping about 2% on Jan 1 to around $48,300 after Thursday's brief spike above $51,000 faded. Renewed Iran tensions and higher oil raise inflation worries and the chance of more Fed hikes; stock and ETF markets were closed for New Year's Day.",
+   "src": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/",
+   "date": "2027-01-01"
+  },
   {
    "text": "Bitcoin briefly hit $51,577 on Dec 31 before settling around $49,100 (+0.8%), helped by progress on a quantum-resistant upgrade. Still, crypto is ending its worst year since 2022, hurt by Fed hikes and a strong dollar.",
    "src": "Invezz",
@@ -27,12 +33,6 @@
    "src": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
    "date": "2026-12-28"
-  },
-  {
-   "text": "Bitcoin climbed back above $50,000 on Christmas Day (about +4.5% in 24 hours, +14% in a week). Traders betting on a fall were forced out (about $343 million of short bets wiped out), and US bitcoin ETFs took in $282 million on Dec 24, the most since Dec 8. Sentiment is still in 'extreme fear'.",
-   "src": "The Crypto Times",
-   "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/",
-   "date": "2026-12-25"
   }
  ]
 }
